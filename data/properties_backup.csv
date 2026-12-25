@@ -1,0 +1,381 @@
+property_id	district	location	property_type	bhk	area_sqft	price_inr	price_per_sqft	furnishing	property_age_years	parking	status	data_source
+BRI0001	Araria	Main Road	Residential	1 BHK	877	1460000	1664.77	Furnished	8	Yes	Available	Synthetic Demo Data
+BRI0002	Araria	Main Road	Residential	2 BHK	1196	3800000	3177.26	Furnished	17	Yes	Sold	Synthetic Demo Data
+BRI0003	Araria	Town Area	Residential	3 BHK	1295	3320000	2563.71	Unfurnished	16	Yes	Available	Synthetic Demo Data
+BRI0004	Araria	Town Area	Commercial	Not Applicable	701	3180000	4536.38	Not Applicable	8	Yes	Available	Synthetic Demo Data
+BRI0005	Araria	Station Road	Residential Plot	Not Applicable	2293	2340000	1020.5	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0006	Araria	Station Road	Agricultural Land	Not Applicable	8349	350000	41.92	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0007	Araria	Town Area	Industrial	Not Applicable	8135	15450000	1899.2	Not Applicable	1	Yes	Sold	Synthetic Demo Data
+BRI0008	Araria	Main Road	Residential	1 BHK	590	1370000	2322.03	Unfurnished	20	Yes	Under Construction	Synthetic Demo Data
+BRI0009	Araria	Town Area	Residential	2 BHK	873	2650000	3035.51	Furnished	9	Yes	Available	Synthetic Demo Data
+BRI0010	Araria	Market Area	Residential	3 BHK	1484	4590000	3092.99	Furnished	11	No	Under Construction	Synthetic Demo Data
+BRI0011	Arwal	Market Area	Residential	2 BHK	1193	2790000	2338.64	Furnished	20	Yes	Available	Synthetic Demo Data
+BRI0012	Arwal	Main Road	Residential	3 BHK	1673	4950000	2958.76	Unfurnished	20	No	Available	Synthetic Demo Data
+BRI0013	Arwal	Main Road	Commercial	Not Applicable	719	4540000	6314.33	Not Applicable	10	No	Sold	Synthetic Demo Data
+BRI0014	Arwal	Market Area	Residential Plot	Not Applicable	1764	3610000	2046.49	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0015	Arwal	Market Area	Agricultural Land	Not Applicable	21358	1730000	81.0	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0016	Arwal	Town Area	Industrial	Not Applicable	6839	7020000	1026.47	Not Applicable	17	No	Under Construction	Synthetic Demo Data
+BRI0017	Arwal	Main Road	Residential	1 BHK	735	1360000	1850.34	Unfurnished	4	Yes	Sold	Synthetic Demo Data
+BRI0018	Arwal	Town Area	Residential	2 BHK	1290	2650000	2054.26	Furnished	20	Yes	Sold	Synthetic Demo Data
+BRI0019	Arwal	Main Road	Residential	3 BHK	1590	5490000	3452.83	Unfurnished	14	Yes	Under Construction	Synthetic Demo Data
+BRI0020	Arwal	Station Road	Commercial	Not Applicable	1646	10880000	6609.96	Not Applicable	8	Yes	Under Construction	Synthetic Demo Data
+BRI0021	Aurangabad	Main Road	Residential	3 BHK	1645	4330000	2632.22	Unfurnished	0	Yes	Under Construction	Synthetic Demo Data
+BRI0022	Aurangabad	Station Road	Commercial	Not Applicable	1530	6390000	4176.47	Not Applicable	20	Yes	Available	Synthetic Demo Data
+BRI0023	Aurangabad	Station Road	Residential Plot	Not Applicable	1561	2420000	1550.29	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0024	Aurangabad	Station Road	Agricultural Land	Not Applicable	21010	700000	33.32	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0025	Aurangabad	Town Area	Industrial	Not Applicable	6423	5970000	929.47	Not Applicable	18	Yes	Available	Synthetic Demo Data
+BRI0026	Aurangabad	Market Area	Residential	1 BHK	585	1870000	3196.58	Furnished	17	No	Available	Synthetic Demo Data
+BRI0027	Aurangabad	Station Road	Residential	2 BHK	985	2980000	3025.38	Semi-Furnished	19	Yes	Available	Synthetic Demo Data
+BRI0028	Aurangabad	Main Road	Residential	3 BHK	1608	7510000	4670.4	Semi-Furnished	20	No	Sold	Synthetic Demo Data
+BRI0029	Aurangabad	Market Area	Commercial	Not Applicable	757	2890000	3817.7	Not Applicable	10	Yes	Available	Synthetic Demo Data
+BRI0030	Aurangabad	Market Area	Residential Plot	Not Applicable	929	700000	753.5	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0031	Banka	Station Road	Commercial	Not Applicable	388	2600000	6701.03	Not Applicable	10	Yes	Available	Synthetic Demo Data
+BRI0032	Banka	Town Area	Residential Plot	Not Applicable	2888	2690000	931.44	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0033	Banka	Market Area	Agricultural Land	Not Applicable	12962	1690000	130.38	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0034	Banka	Town Area	Industrial	Not Applicable	4045	3820000	944.38	Not Applicable	13	No	Under Construction	Synthetic Demo Data
+BRI0035	Banka	Town Area	Residential	1 BHK	789	2220000	2813.69	Unfurnished	1	Yes	Available	Synthetic Demo Data
+BRI0036	Banka	Town Area	Residential	2 BHK	1222	3020000	2471.36	Furnished	3	Yes	Available	Synthetic Demo Data
+BRI0037	Banka	Town Area	Residential	3 BHK	1343	4110000	3060.31	Semi-Furnished	8	Yes	Available	Synthetic Demo Data
+BRI0038	Banka	Market Area	Commercial	Not Applicable	1377	4090000	2970.23	Not Applicable	20	Yes	Available	Synthetic Demo Data
+BRI0039	Banka	Market Area	Residential Plot	Not Applicable	1581	1960000	1239.72	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0040	Banka	Town Area	Agricultural Land	Not Applicable	18141	2640000	145.53	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0041	Begusarai	Town Area	Residential Plot	Not Applicable	908	2710000	2984.58	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0042	Begusarai	Market Area	Agricultural Land	Not Applicable	14347	1280000	89.22	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0043	Begusarai	Main Road	Industrial	Not Applicable	5611	10300000	1835.68	Not Applicable	1	No	Available	Synthetic Demo Data
+BRI0044	Begusarai	Main Road	Residential	1 BHK	575	1900000	3304.35	Unfurnished	16	Yes	Available	Synthetic Demo Data
+BRI0045	Begusarai	Main Road	Residential	2 BHK	1285	3890000	3027.24	Furnished	19	No	Available	Synthetic Demo Data
+BRI0046	Begusarai	Station Road	Residential	3 BHK	1783	6550000	3673.58	Furnished	19	No	Available	Synthetic Demo Data
+BRI0047	Begusarai	Town Area	Commercial	Not Applicable	784	3750000	4783.16	Not Applicable	10	No	Available	Synthetic Demo Data
+BRI0048	Begusarai	Town Area	Residential Plot	Not Applicable	1436	3290000	2291.09	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0049	Begusarai	Main Road	Agricultural Land	Not Applicable	15360	2410000	156.9	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0050	Begusarai	Market Area	Industrial	Not Applicable	10008	27030000	2700.84	Not Applicable	18	Yes	Available	Synthetic Demo Data
+BRI0051	Bhagalpur	Adampur	Agricultural Land	Not Applicable	21576	1500000	69.52	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0052	Bhagalpur	Adampur	Industrial	Not Applicable	6502	14790000	2274.68	Not Applicable	5	No	Sold	Synthetic Demo Data
+BRI0053	Bhagalpur	Nathnagar	Residential	1 BHK	891	3790000	4253.65	Unfurnished	9	Yes	Available	Synthetic Demo Data
+BRI0054	Bhagalpur	Tilkamanjhi	Residential	2 BHK	909	4910000	5401.54	Furnished	17	No	Under Construction	Synthetic Demo Data
+BRI0055	Bhagalpur	Adampur	Residential	3 BHK	1551	6150000	3965.18	Semi-Furnished	20	No	Sold	Synthetic Demo Data
+BRI0056	Bhagalpur	Nathnagar	Commercial	Not Applicable	439	3700000	8428.25	Not Applicable	8	Yes	Available	Synthetic Demo Data
+BRI0057	Bhagalpur	Tilkamanjhi	Residential Plot	Not Applicable	1435	3560000	2480.84	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0058	Bhagalpur	Adampur	Agricultural Land	Not Applicable	19478	2120000	108.84	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0059	Bhagalpur	Tilkamanjhi	Industrial	Not Applicable	4332	6040000	1394.28	Not Applicable	4	No	Available	Synthetic Demo Data
+BRI0060	Bhagalpur	Tilkamanjhi	Residential	1 BHK	770	2030000	2636.36	Semi-Furnished	9	No	Available	Synthetic Demo Data
+BRI0061	Bhojpur	Market Area	Industrial	Not Applicable	6588	16360000	2483.3	Not Applicable	11	Yes	Sold	Synthetic Demo Data
+BRI0062	Bhojpur	Station Road	Residential	1 BHK	633	2300000	3633.49	Semi-Furnished	5	Yes	Available	Synthetic Demo Data
+BRI0063	Bhojpur	Town Area	Residential	2 BHK	1250	5420000	4336.0	Semi-Furnished	7	Yes	Available	Synthetic Demo Data
+BRI0064	Bhojpur	Station Road	Residential	3 BHK	1239	6090000	4915.25	Furnished	7	No	Sold	Synthetic Demo Data
+BRI0065	Bhojpur	Station Road	Commercial	Not Applicable	716	3090000	4315.64	Not Applicable	6	No	Sold	Synthetic Demo Data
+BRI0066	Bhojpur	Station Road	Residential Plot	Not Applicable	1184	3060000	2584.46	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0067	Bhojpur	Main Road	Agricultural Land	Not Applicable	21692	1820000	83.9	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0068	Bhojpur	Main Road	Industrial	Not Applicable	4389	13060000	2975.62	Not Applicable	8	No	Available	Synthetic Demo Data
+BRI0069	Bhojpur	Main Road	Residential	1 BHK	605	1770000	2925.62	Unfurnished	11	No	Under Construction	Synthetic Demo Data
+BRI0070	Bhojpur	Main Road	Residential	2 BHK	1047	4460000	4259.79	Semi-Furnished	6	No	Available	Synthetic Demo Data
+BRI0071	Buxar	Nawanagar	Residential	1 BHK	816	2830000	3468.14	Unfurnished	17	No	Available	Synthetic Demo Data
+BRI0072	Buxar	Itarhi	Residential	2 BHK	885	3790000	4282.49	Unfurnished	10	Yes	Under Construction	Synthetic Demo Data
+BRI0073	Buxar	Dumraon	Residential	3 BHK	1719	5730000	3333.33	Semi-Furnished	13	No	Sold	Synthetic Demo Data
+BRI0074	Buxar	Nawanagar	Commercial	Not Applicable	642	3410000	5311.53	Not Applicable	12	No	Available	Synthetic Demo Data
+BRI0075	Buxar	Nawanagar	Residential Plot	Not Applicable	901	1150000	1276.36	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0076	Buxar	Nawanagar	Agricultural Land	Not Applicable	24004	2660000	110.81	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0077	Buxar	Buxar Town	Industrial	Not Applicable	9738	18670000	1917.23	Not Applicable	6	Yes	Sold	Synthetic Demo Data
+BRI0078	Buxar	Dumraon	Residential	1 BHK	695	1900000	2733.81	Unfurnished	20	Yes	Under Construction	Synthetic Demo Data
+BRI0079	Buxar	Dumraon	Residential	2 BHK	1194	3440000	2881.07	Furnished	6	Yes	Available	Synthetic Demo Data
+BRI0080	Buxar	Nawanagar	Residential	3 BHK	1686	7000000	4151.84	Semi-Furnished	2	Yes	Sold	Synthetic Demo Data
+BRI0081	Darbhanga	Tower Chowk	Residential	2 BHK	1103	4080000	3699.0	Unfurnished	4	Yes	Available	Synthetic Demo Data
+BRI0082	Darbhanga	Laheriasarai	Residential	3 BHK	1424	5080000	3567.42	Semi-Furnished	16	Yes	Available	Synthetic Demo Data
+BRI0083	Darbhanga	Tower Chowk	Commercial	Not Applicable	1184	5300000	4476.35	Not Applicable	14	No	Under Construction	Synthetic Demo Data
+BRI0084	Darbhanga	Tower Chowk	Residential Plot	Not Applicable	2726	7870000	2887.01	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0085	Darbhanga	Tower Chowk	Agricultural Land	Not Applicable	13493	1810000	134.14	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0086	Darbhanga	Benta	Industrial	Not Applicable	6419	11800000	1838.29	Not Applicable	2	Yes	Under Construction	Synthetic Demo Data
+BRI0087	Darbhanga	Donar	Residential	1 BHK	721	2060000	2857.14	Furnished	17	Yes	Available	Synthetic Demo Data
+BRI0088	Darbhanga	Benta	Residential	2 BHK	1046	4680000	4474.19	Furnished	6	No	Sold	Synthetic Demo Data
+BRI0089	Darbhanga	Laheriasarai	Residential	3 BHK	1755	7910000	4507.12	Furnished	1	No	Sold	Synthetic Demo Data
+BRI0090	Darbhanga	Tower Chowk	Commercial	Not Applicable	1429	8730000	6109.17	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0091	East Champaran	Market Area	Residential	3 BHK	1629	6120000	3756.91	Unfurnished	17	No	Available	Synthetic Demo Data
+BRI0092	East Champaran	Town Area	Commercial	Not Applicable	808	4140000	5123.76	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0093	East Champaran	Main Road	Residential Plot	Not Applicable	1576	3440000	2182.74	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0094	East Champaran	Main Road	Agricultural Land	Not Applicable	17911	1930000	107.76	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0095	East Champaran	Station Road	Industrial	Not Applicable	9522	10960000	1151.02	Not Applicable	14	Yes	Available	Synthetic Demo Data
+BRI0096	East Champaran	Station Road	Residential	1 BHK	744	1690000	2271.51	Semi-Furnished	14	No	Under Construction	Synthetic Demo Data
+BRI0097	East Champaran	Main Road	Residential	2 BHK	1235	5040000	4080.97	Semi-Furnished	13	No	Available	Synthetic Demo Data
+BRI0098	East Champaran	Main Road	Residential	3 BHK	1752	4400000	2511.42	Furnished	11	Yes	Available	Synthetic Demo Data
+BRI0099	East Champaran	Market Area	Commercial	Not Applicable	756	2940000	3888.89	Not Applicable	0	Yes	Available	Synthetic Demo Data
+BRI0100	East Champaran	Town Area	Residential Plot	Not Applicable	2839	5320000	1873.9	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0101	Gaya	Civil Lines	Commercial	Not Applicable	1682	9270000	5511.3	Not Applicable	11	Yes	Available	Synthetic Demo Data
+BRI0102	Gaya	Manpur	Residential Plot	Not Applicable	2174	2460000	1131.55	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0103	Gaya	A.P. Colony	Agricultural Land	Not Applicable	23867	2980000	124.86	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0104	Gaya	Manpur	Industrial	Not Applicable	5749	7720000	1342.84	Not Applicable	20	Yes	Available	Synthetic Demo Data
+BRI0105	Gaya	A.P. Colony	Residential	1 BHK	900	3240000	3600.0	Unfurnished	3	No	Available	Synthetic Demo Data
+BRI0106	Gaya	A.P. Colony	Residential	2 BHK	1188	4480000	3771.04	Unfurnished	16	Yes	Under Construction	Synthetic Demo Data
+BRI0107	Gaya	A.P. Colony	Residential	3 BHK	1701	5920000	3480.31	Unfurnished	11	Yes	Sold	Synthetic Demo Data
+BRI0108	Gaya	A.P. Colony	Commercial	Not Applicable	610	5360000	8786.89	Not Applicable	20	No	Under Construction	Synthetic Demo Data
+BRI0109	Gaya	Manpur	Residential Plot	Not Applicable	2684	7610000	2835.32	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0110	Gaya	Manpur	Agricultural Land	Not Applicable	13044	1900000	145.66	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0111	Gopalganj	Town Area	Residential Plot	Not Applicable	2746	2940000	1070.65	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0112	Gopalganj	Market Area	Agricultural Land	Not Applicable	16023	560000	34.95	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0113	Gopalganj	Station Road	Industrial	Not Applicable	10488	13390000	1276.7	Not Applicable	8	No	Under Construction	Synthetic Demo Data
+BRI0114	Gopalganj	Town Area	Residential	1 BHK	834	1400000	1678.66	Furnished	6	No	Available	Synthetic Demo Data
+BRI0115	Gopalganj	Main Road	Residential	2 BHK	1134	4040000	3562.61	Unfurnished	15	No	Sold	Synthetic Demo Data
+BRI0116	Gopalganj	Station Road	Residential	3 BHK	1295	3920000	3027.03	Unfurnished	12	No	Available	Synthetic Demo Data
+BRI0117	Gopalganj	Station Road	Commercial	Not Applicable	1219	6780000	5561.94	Not Applicable	11	No	Sold	Synthetic Demo Data
+BRI0118	Gopalganj	Market Area	Residential Plot	Not Applicable	2758	3080000	1116.75	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0119	Gopalganj	Main Road	Agricultural Land	Not Applicable	8953	1110000	123.98	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0120	Gopalganj	Town Area	Industrial	Not Applicable	11279	32030000	2839.79	Not Applicable	5	Yes	Available	Synthetic Demo Data
+BRI0121	Jamui	Main Road	Agricultural Land	Not Applicable	14060	1720000	122.33	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0122	Jamui	Main Road	Industrial	Not Applicable	5680	7460000	1313.38	Not Applicable	11	No	Available	Synthetic Demo Data
+BRI0123	Jamui	Market Area	Residential	1 BHK	912	2090000	2291.67	Furnished	8	No	Available	Synthetic Demo Data
+BRI0124	Jamui	Town Area	Residential	2 BHK	1176	4010000	3409.86	Furnished	15	No	Available	Synthetic Demo Data
+BRI0125	Jamui	Main Road	Residential	3 BHK	1690	5170000	3059.17	Furnished	5	No	Under Construction	Synthetic Demo Data
+BRI0126	Jamui	Market Area	Commercial	Not Applicable	383	1650000	4308.09	Not Applicable	2	Yes	Available	Synthetic Demo Data
+BRI0127	Jamui	Main Road	Residential Plot	Not Applicable	2144	1530000	713.62	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0128	Jamui	Town Area	Agricultural Land	Not Applicable	23286	2970000	127.54	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0129	Jamui	Main Road	Industrial	Not Applicable	9881	24520000	2481.53	Not Applicable	9	No	Sold	Synthetic Demo Data
+BRI0130	Jamui	Main Road	Residential	1 BHK	862	2520000	2923.43	Furnished	3	No	Available	Synthetic Demo Data
+BRI0131	Jehanabad	Main Road	Industrial	Not Applicable	5073	6410000	1263.55	Not Applicable	17	Yes	Available	Synthetic Demo Data
+BRI0132	Jehanabad	Market Area	Residential	1 BHK	759	1720000	2266.14	Semi-Furnished	19	Yes	Under Construction	Synthetic Demo Data
+BRI0133	Jehanabad	Market Area	Residential	2 BHK	997	3260000	3269.81	Furnished	14	No	Available	Synthetic Demo Data
+BRI0134	Jehanabad	Market Area	Residential	3 BHK	1635	4000000	2446.48	Unfurnished	7	No	Available	Synthetic Demo Data
+BRI0135	Jehanabad	Main Road	Commercial	Not Applicable	396	1150000	2904.04	Not Applicable	9	No	Under Construction	Synthetic Demo Data
+BRI0136	Jehanabad	Station Road	Residential Plot	Not Applicable	2819	4930000	1748.85	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0137	Jehanabad	Main Road	Agricultural Land	Not Applicable	21399	2130000	99.54	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0138	Jehanabad	Main Road	Industrial	Not Applicable	3153	8080000	2562.64	Not Applicable	10	Yes	Under Construction	Synthetic Demo Data
+BRI0139	Jehanabad	Main Road	Residential	1 BHK	667	2050000	3073.46	Unfurnished	18	No	Available	Synthetic Demo Data
+BRI0140	Jehanabad	Market Area	Residential	2 BHK	1240	4170000	3362.9	Unfurnished	15	No	Sold	Synthetic Demo Data
+BRI0141	Kaimur	Town Area	Residential	1 BHK	849	1910000	2249.71	Furnished	15	No	Sold	Synthetic Demo Data
+BRI0142	Kaimur	Town Area	Residential	2 BHK	1020	2580000	2529.41	Furnished	3	No	Under Construction	Synthetic Demo Data
+BRI0143	Kaimur	Main Road	Residential	3 BHK	1495	5580000	3732.44	Unfurnished	12	No	Available	Synthetic Demo Data
+BRI0144	Kaimur	Town Area	Commercial	Not Applicable	894	3410000	3814.32	Not Applicable	3	Yes	Sold	Synthetic Demo Data
+BRI0145	Kaimur	Town Area	Residential Plot	Not Applicable	2592	1810000	698.3	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0146	Kaimur	Station Road	Agricultural Land	Not Applicable	19484	2490000	127.8	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0147	Kaimur	Main Road	Industrial	Not Applicable	11498	12020000	1045.4	Not Applicable	9	No	Sold	Synthetic Demo Data
+BRI0148	Kaimur	Main Road	Residential	1 BHK	564	1740000	3085.11	Furnished	19	No	Available	Synthetic Demo Data
+BRI0149	Kaimur	Market Area	Residential	2 BHK	1132	3050000	2694.35	Furnished	7	Yes	Sold	Synthetic Demo Data
+BRI0150	Kaimur	Town Area	Residential	3 BHK	1710	7470000	4368.42	Unfurnished	9	No	Under Construction	Synthetic Demo Data
+BRI0151	Katihar	Market Area	Residential	2 BHK	1091	2810000	2575.62	Furnished	17	Yes	Sold	Synthetic Demo Data
+BRI0152	Katihar	Station Road	Residential	3 BHK	1271	3880000	3052.71	Semi-Furnished	13	Yes	Under Construction	Synthetic Demo Data
+BRI0153	Katihar	Town Area	Commercial	Not Applicable	1736	7580000	4366.36	Not Applicable	18	Yes	Sold	Synthetic Demo Data
+BRI0154	Katihar	Town Area	Residential Plot	Not Applicable	2883	3670000	1272.98	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0155	Katihar	Town Area	Agricultural Land	Not Applicable	15544	2230000	143.46	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0156	Katihar	Town Area	Industrial	Not Applicable	6326	17060000	2696.81	Not Applicable	13	No	Available	Synthetic Demo Data
+BRI0157	Katihar	Main Road	Residential	1 BHK	911	2950000	3238.2	Semi-Furnished	12	No	Available	Synthetic Demo Data
+BRI0158	Katihar	Main Road	Residential	2 BHK	914	2840000	3107.22	Semi-Furnished	18	No	Available	Synthetic Demo Data
+BRI0159	Katihar	Market Area	Residential	3 BHK	1738	8100000	4660.53	Unfurnished	0	No	Available	Synthetic Demo Data
+BRI0160	Katihar	Main Road	Commercial	Not Applicable	403	2110000	5235.73	Not Applicable	8	No	Under Construction	Synthetic Demo Data
+BRI0161	Khagaria	Main Road	Residential	3 BHK	1536	6190000	4029.95	Semi-Furnished	17	No	Under Construction	Synthetic Demo Data
+BRI0162	Khagaria	Main Road	Commercial	Not Applicable	1514	4290000	2833.55	Not Applicable	20	Yes	Under Construction	Synthetic Demo Data
+BRI0163	Khagaria	Town Area	Residential Plot	Not Applicable	2677	5750000	2147.93	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0164	Khagaria	Main Road	Agricultural Land	Not Applicable	10451	1240000	118.65	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0165	Khagaria	Town Area	Industrial	Not Applicable	7814	17930000	2294.6	Not Applicable	9	No	Under Construction	Synthetic Demo Data
+BRI0166	Khagaria	Market Area	Residential	1 BHK	624	1170000	1875.0	Unfurnished	13	Yes	Available	Synthetic Demo Data
+BRI0167	Khagaria	Market Area	Residential	2 BHK	890	2650000	2977.53	Unfurnished	12	No	Available	Synthetic Demo Data
+BRI0168	Khagaria	Town Area	Residential	3 BHK	1437	4520000	3145.44	Semi-Furnished	8	Yes	Under Construction	Synthetic Demo Data
+BRI0169	Khagaria	Station Road	Commercial	Not Applicable	839	4740000	5649.58	Not Applicable	5	No	Available	Synthetic Demo Data
+BRI0170	Khagaria	Station Road	Residential Plot	Not Applicable	2125	3420000	1609.41	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0171	Kishanganj	Main Road	Commercial	Not Applicable	1185	7700000	6497.89	Not Applicable	6	No	Sold	Synthetic Demo Data
+BRI0172	Kishanganj	Station Road	Residential Plot	Not Applicable	1871	2270000	1213.25	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0173	Kishanganj	Station Road	Agricultural Land	Not Applicable	14674	490000	33.39	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0174	Kishanganj	Market Area	Industrial	Not Applicable	2632	4930000	1873.1	Not Applicable	1	No	Sold	Synthetic Demo Data
+BRI0175	Kishanganj	Market Area	Residential	1 BHK	860	2370000	2755.81	Unfurnished	7	No	Available	Synthetic Demo Data
+BRI0176	Kishanganj	Town Area	Residential	2 BHK	1171	2400000	2049.53	Unfurnished	20	No	Available	Synthetic Demo Data
+BRI0177	Kishanganj	Town Area	Residential	3 BHK	1234	4260000	3452.19	Furnished	4	No	Under Construction	Synthetic Demo Data
+BRI0178	Kishanganj	Market Area	Commercial	Not Applicable	609	2120000	3481.12	Not Applicable	17	No	Under Construction	Synthetic Demo Data
+BRI0179	Kishanganj	Station Road	Residential Plot	Not Applicable	1952	4040000	2069.67	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0180	Kishanganj	Main Road	Agricultural Land	Not Applicable	16099	2140000	132.93	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0181	Lakhisarai	Town Area	Residential Plot	Not Applicable	1476	2770000	1876.69	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0182	Lakhisarai	Main Road	Agricultural Land	Not Applicable	23262	1810000	77.81	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0183	Lakhisarai	Town Area	Industrial	Not Applicable	6832	12830000	1877.93	Not Applicable	14	No	Under Construction	Synthetic Demo Data
+BRI0184	Lakhisarai	Main Road	Residential	1 BHK	876	2690000	3070.78	Unfurnished	3	No	Available	Synthetic Demo Data
+BRI0185	Lakhisarai	Town Area	Residential	2 BHK	1167	4260000	3650.39	Semi-Furnished	17	Yes	Available	Synthetic Demo Data
+BRI0186	Lakhisarai	Station Road	Residential	3 BHK	1509	5650000	3744.2	Furnished	3	Yes	Available	Synthetic Demo Data
+BRI0187	Lakhisarai	Town Area	Commercial	Not Applicable	1258	4030000	3203.5	Not Applicable	7	No	Available	Synthetic Demo Data
+BRI0188	Lakhisarai	Market Area	Residential Plot	Not Applicable	2419	4200000	1736.25	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0189	Lakhisarai	Town Area	Agricultural Land	Not Applicable	18594	2130000	114.55	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0190	Lakhisarai	Town Area	Industrial	Not Applicable	7083	6080000	858.39	Not Applicable	11	No	Available	Synthetic Demo Data
+BRI0191	Madhepura	Station Road	Agricultural Land	Not Applicable	12736	1770000	138.98	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0192	Madhepura	Town Area	Industrial	Not Applicable	11420	27850000	2438.7	Not Applicable	20	Yes	Under Construction	Synthetic Demo Data
+BRI0193	Madhepura	Main Road	Residential	1 BHK	691	1210000	1751.09	Semi-Furnished	3	Yes	Available	Synthetic Demo Data
+BRI0194	Madhepura	Market Area	Residential	2 BHK	875	2820000	3222.86	Furnished	7	Yes	Available	Synthetic Demo Data
+BRI0195	Madhepura	Station Road	Residential	3 BHK	1800	4550000	2527.78	Semi-Furnished	7	Yes	Available	Synthetic Demo Data
+BRI0196	Madhepura	Main Road	Commercial	Not Applicable	546	3770000	6904.76	Not Applicable	17	Yes	Under Construction	Synthetic Demo Data
+BRI0197	Madhepura	Market Area	Residential Plot	Not Applicable	1005	780000	776.12	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0198	Madhepura	Station Road	Agricultural Land	Not Applicable	24295	1740000	71.62	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0199	Madhepura	Town Area	Industrial	Not Applicable	3358	3280000	976.77	Not Applicable	13	Yes	Available	Synthetic Demo Data
+BRI0200	Madhepura	Market Area	Residential	1 BHK	779	2040000	2618.74	Unfurnished	16	No	Available	Synthetic Demo Data
+BRI0201	Madhubani	Main Road	Industrial	Not Applicable	3210	7930000	2470.4	Not Applicable	16	No	Under Construction	Synthetic Demo Data
+BRI0202	Madhubani	Town Area	Residential	1 BHK	581	2010000	3459.55	Semi-Furnished	12	No	Available	Synthetic Demo Data
+BRI0203	Madhubani	Market Area	Residential	2 BHK	887	3560000	4013.53	Unfurnished	10	Yes	Available	Synthetic Demo Data
+BRI0204	Madhubani	Station Road	Residential	3 BHK	1481	5950000	4017.56	Unfurnished	18	No	Under Construction	Synthetic Demo Data
+BRI0205	Madhubani	Market Area	Commercial	Not Applicable	1179	6540000	5547.07	Not Applicable	13	Yes	Available	Synthetic Demo Data
+BRI0206	Madhubani	Town Area	Residential Plot	Not Applicable	2661	3980000	1495.68	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0207	Madhubani	Town Area	Agricultural Land	Not Applicable	16106	2230000	138.46	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0208	Madhubani	Market Area	Industrial	Not Applicable	4057	6310000	1555.34	Not Applicable	10	No	Under Construction	Synthetic Demo Data
+BRI0209	Madhubani	Town Area	Residential	1 BHK	901	2990000	3318.53	Furnished	2	Yes	Available	Synthetic Demo Data
+BRI0210	Madhubani	Main Road	Residential	2 BHK	899	3310000	3681.87	Furnished	11	No	Available	Synthetic Demo Data
+BRI0211	Munger	Station Road	Residential	1 BHK	760	1670000	2197.37	Unfurnished	13	No	Available	Synthetic Demo Data
+BRI0212	Munger	Market Area	Residential	2 BHK	1030	2250000	2184.47	Furnished	16	No	Available	Synthetic Demo Data
+BRI0213	Munger	Market Area	Residential	3 BHK	1310	4060000	3099.24	Semi-Furnished	17	No	Available	Synthetic Demo Data
+BRI0214	Munger	Main Road	Commercial	Not Applicable	1128	7760000	6879.43	Not Applicable	19	No	Available	Synthetic Demo Data
+BRI0215	Munger	Station Road	Residential Plot	Not Applicable	1638	1800000	1098.9	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0216	Munger	Town Area	Agricultural Land	Not Applicable	16502	520000	31.51	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0217	Munger	Market Area	Industrial	Not Applicable	3640	4020000	1104.4	Not Applicable	20	Yes	Available	Synthetic Demo Data
+BRI0218	Munger	Station Road	Residential	1 BHK	742	1710000	2304.58	Furnished	10	No	Under Construction	Synthetic Demo Data
+BRI0219	Munger	Market Area	Residential	2 BHK	1247	4790000	3841.22	Furnished	19	Yes	Available	Synthetic Demo Data
+BRI0220	Munger	Town Area	Residential	3 BHK	1832	4340000	2369.0	Semi-Furnished	2	No	Sold	Synthetic Demo Data
+BRI0221	Muzaffarpur	Kanti Road	Residential	2 BHK	1160	4970000	4284.48	Furnished	8	No	Available	Synthetic Demo Data
+BRI0222	Muzaffarpur	Brahmpura	Residential	3 BHK	1313	5790000	4409.75	Semi-Furnished	18	Yes	Under Construction	Synthetic Demo Data
+BRI0223	Muzaffarpur	Motijheel	Commercial	Not Applicable	1059	12030000	11359.77	Not Applicable	1	Yes	Available	Synthetic Demo Data
+BRI0224	Muzaffarpur	Motijheel	Residential Plot	Not Applicable	1765	5140000	2912.18	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0225	Muzaffarpur	Kanti Road	Agricultural Land	Not Applicable	15751	790000	50.16	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0226	Muzaffarpur	Mithanpura	Industrial	Not Applicable	5378	8690000	1615.84	Not Applicable	17	No	Available	Synthetic Demo Data
+BRI0227	Muzaffarpur	Mithanpura	Residential	1 BHK	753	3410000	4528.55	Semi-Furnished	1	No	Available	Synthetic Demo Data
+BRI0228	Muzaffarpur	Motijheel	Residential	2 BHK	1291	5030000	3896.2	Unfurnished	13	No	Sold	Synthetic Demo Data
+BRI0229	Muzaffarpur	Mithanpura	Residential	3 BHK	1317	6390000	4851.94	Furnished	10	No	Sold	Synthetic Demo Data
+BRI0230	Muzaffarpur	Mithanpura	Commercial	Not Applicable	1144	11810000	10323.43	Not Applicable	7	No	Sold	Synthetic Demo Data
+BRI0231	Nalanda	Main Road	Residential	3 BHK	1605	8560000	5333.33	Furnished	10	Yes	Under Construction	Synthetic Demo Data
+BRI0232	Nalanda	Station Road	Commercial	Not Applicable	1295	9230000	7127.41	Not Applicable	16	No	Available	Synthetic Demo Data
+BRI0233	Nalanda	Station Road	Residential Plot	Not Applicable	1504	1900000	1263.3	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0234	Nalanda	Main Road	Agricultural Land	Not Applicable	11464	630000	54.95	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0235	Nalanda	Town Area	Industrial	Not Applicable	5402	18350000	3396.89	Not Applicable	20	No	Sold	Synthetic Demo Data
+BRI0236	Nalanda	Market Area	Residential	1 BHK	898	3420000	3808.46	Unfurnished	18	No	Under Construction	Synthetic Demo Data
+BRI0237	Nalanda	Main Road	Residential	2 BHK	1075	2780000	2586.05	Unfurnished	14	No	Under Construction	Synthetic Demo Data
+BRI0238	Nalanda	Main Road	Residential	3 BHK	1560	6640000	4256.41	Semi-Furnished	9	Yes	Sold	Synthetic Demo Data
+BRI0239	Nalanda	Town Area	Commercial	Not Applicable	1005	8370000	8328.36	Not Applicable	2	No	Available	Synthetic Demo Data
+BRI0240	Nalanda	Station Road	Residential Plot	Not Applicable	1068	1830000	1713.48	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0241	Nawada	Main Road	Commercial	Not Applicable	1489	7190000	4828.74	Not Applicable	4	No	Available	Synthetic Demo Data
+BRI0242	Nawada	Market Area	Residential Plot	Not Applicable	2306	5090000	2207.29	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0243	Nawada	Town Area	Agricultural Land	Not Applicable	6282	390000	62.08	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0244	Nawada	Station Road	Industrial	Not Applicable	11086	20040000	1807.69	Not Applicable	5	No	Under Construction	Synthetic Demo Data
+BRI0245	Nawada	Main Road	Residential	1 BHK	748	1630000	2179.14	Unfurnished	10	No	Available	Synthetic Demo Data
+BRI0246	Nawada	Station Road	Residential	2 BHK	1018	2110000	2072.69	Semi-Furnished	12	Yes	Under Construction	Synthetic Demo Data
+BRI0247	Nawada	Market Area	Residential	3 BHK	1283	4490000	3499.61	Semi-Furnished	4	No	Under Construction	Synthetic Demo Data
+BRI0248	Nawada	Station Road	Commercial	Not Applicable	1468	8710000	5933.24	Not Applicable	2	No	Under Construction	Synthetic Demo Data
+BRI0249	Nawada	Town Area	Residential Plot	Not Applicable	1423	2410000	1693.61	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0250	Nawada	Station Road	Agricultural Land	Not Applicable	21662	1670000	77.09	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0251	Patna	Phulwari Sharif	Residential Plot	Not Applicable	1638	7600000	4639.8	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0252	Patna	Kankarbagh	Agricultural Land	Not Applicable	11291	790000	69.97	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0253	Patna	Bihta	Industrial	Not Applicable	3764	11000000	2922.42	Not Applicable	3	No	Available	Synthetic Demo Data
+BRI0254	Patna	Phulwari Sharif	Residential	1 BHK	617	3280000	5316.05	Furnished	4	Yes	Available	Synthetic Demo Data
+BRI0255	Patna	Kankarbagh	Residential	2 BHK	872	5010000	5745.41	Semi-Furnished	7	No	Under Construction	Synthetic Demo Data
+BRI0256	Patna	Phulwari Sharif	Residential	3 BHK	1746	10160000	5819.01	Furnished	15	No	Under Construction	Synthetic Demo Data
+BRI0257	Patna	Kankarbagh	Commercial	Not Applicable	827	11140000	13470.37	Not Applicable	16	Yes	Sold	Synthetic Demo Data
+BRI0258	Patna	Phulwari Sharif	Residential Plot	Not Applicable	1466	6400000	4365.62	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0259	Patna	Bihta	Agricultural Land	Not Applicable	17163	2040000	118.86	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0260	Patna	Bihta	Industrial	Not Applicable	4542	13070000	2877.59	Not Applicable	5	No	Under Construction	Synthetic Demo Data
+BRI0261	Purnia	Market Area	Agricultural Land	Not Applicable	9828	1420000	144.49	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0262	Purnia	Town Area	Industrial	Not Applicable	9891	34250000	3462.74	Not Applicable	0	Yes	Sold	Synthetic Demo Data
+BRI0263	Purnia	Main Road	Residential	1 BHK	807	2360000	2924.41	Furnished	12	Yes	Under Construction	Synthetic Demo Data
+BRI0264	Purnia	Main Road	Residential	2 BHK	1013	5080000	5014.81	Semi-Furnished	20	Yes	Available	Synthetic Demo Data
+BRI0265	Purnia	Town Area	Residential	3 BHK	1493	8770000	5874.08	Unfurnished	15	No	Available	Synthetic Demo Data
+BRI0266	Purnia	Market Area	Commercial	Not Applicable	1510	5400000	3576.16	Not Applicable	2	No	Available	Synthetic Demo Data
+BRI0267	Purnia	Main Road	Residential Plot	Not Applicable	1512	3110000	2056.88	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0268	Purnia	Main Road	Agricultural Land	Not Applicable	14440	930000	64.4	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0269	Purnia	Main Road	Industrial	Not Applicable	6406	14100000	2201.06	Not Applicable	19	Yes	Sold	Synthetic Demo Data
+BRI0270	Purnia	Station Road	Residential	1 BHK	805	2730000	3391.3	Unfurnished	0	Yes	Available	Synthetic Demo Data
+BRI0271	Rohtas	Market Area	Industrial	Not Applicable	9532	8610000	903.27	Not Applicable	11	No	Available	Synthetic Demo Data
+BRI0272	Rohtas	Town Area	Residential	1 BHK	890	2670000	3000.0	Semi-Furnished	16	Yes	Available	Synthetic Demo Data
+BRI0273	Rohtas	Main Road	Residential	2 BHK	1297	4190000	3230.53	Semi-Furnished	20	No	Under Construction	Synthetic Demo Data
+BRI0274	Rohtas	Market Area	Residential	3 BHK	1565	7240000	4626.2	Furnished	11	No	Available	Synthetic Demo Data
+BRI0275	Rohtas	Town Area	Commercial	Not Applicable	340	1680000	4941.18	Not Applicable	10	No	Available	Synthetic Demo Data
+BRI0276	Rohtas	Town Area	Residential Plot	Not Applicable	1646	3690000	2241.8	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0277	Rohtas	Market Area	Agricultural Land	Not Applicable	6211	430000	69.23	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0278	Rohtas	Station Road	Industrial	Not Applicable	3186	5180000	1625.86	Not Applicable	9	No	Sold	Synthetic Demo Data
+BRI0279	Rohtas	Station Road	Residential	1 BHK	568	1790000	3151.41	Semi-Furnished	6	Yes	Under Construction	Synthetic Demo Data
+BRI0280	Rohtas	Town Area	Residential	2 BHK	989	2450000	2477.25	Semi-Furnished	11	No	Sold	Synthetic Demo Data
+BRI0281	Saharsa	Station Road	Residential	1 BHK	723	2360000	3264.18	Unfurnished	15	No	Sold	Synthetic Demo Data
+BRI0282	Saharsa	Station Road	Residential	2 BHK	1260	2760000	2190.48	Furnished	13	Yes	Sold	Synthetic Demo Data
+BRI0283	Saharsa	Town Area	Residential	3 BHK	1528	3900000	2552.36	Unfurnished	10	No	Under Construction	Synthetic Demo Data
+BRI0284	Saharsa	Town Area	Commercial	Not Applicable	1484	9480000	6388.14	Not Applicable	5	No	Sold	Synthetic Demo Data
+BRI0285	Saharsa	Town Area	Residential Plot	Not Applicable	1073	2050000	1910.53	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0286	Saharsa	Main Road	Agricultural Land	Not Applicable	13996	1590000	113.6	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0287	Saharsa	Town Area	Industrial	Not Applicable	9155	14620000	1596.94	Not Applicable	5	Yes	Available	Synthetic Demo Data
+BRI0288	Saharsa	Town Area	Residential	1 BHK	567	1060000	1869.49	Unfurnished	7	No	Under Construction	Synthetic Demo Data
+BRI0289	Saharsa	Station Road	Residential	2 BHK	1336	4240000	3173.65	Furnished	19	No	Sold	Synthetic Demo Data
+BRI0290	Saharsa	Station Road	Residential	3 BHK	1654	6940000	4195.89	Furnished	18	No	Under Construction	Synthetic Demo Data
+BRI0291	Samastipur	Town Area	Residential	2 BHK	1182	3260000	2758.04	Furnished	3	No	Available	Synthetic Demo Data
+BRI0292	Samastipur	Station Road	Residential	3 BHK	1775	4900000	2760.56	Unfurnished	8	Yes	Sold	Synthetic Demo Data
+BRI0293	Samastipur	Market Area	Commercial	Not Applicable	1671	13170000	7881.51	Not Applicable	15	Yes	Available	Synthetic Demo Data
+BRI0294	Samastipur	Main Road	Residential Plot	Not Applicable	1203	1840000	1529.51	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0295	Samastipur	Station Road	Agricultural Land	Not Applicable	15472	1830000	118.28	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0296	Samastipur	Market Area	Industrial	Not Applicable	7414	20770000	2801.46	Not Applicable	20	No	Available	Synthetic Demo Data
+BRI0297	Samastipur	Station Road	Residential	1 BHK	612	2140000	3496.73	Furnished	4	Yes	Sold	Synthetic Demo Data
+BRI0298	Samastipur	Main Road	Residential	2 BHK	1133	3840000	3389.23	Unfurnished	14	Yes	Available	Synthetic Demo Data
+BRI0299	Samastipur	Main Road	Residential	3 BHK	1516	5310000	3502.64	Unfurnished	15	No	Sold	Synthetic Demo Data
+BRI0300	Samastipur	Town Area	Commercial	Not Applicable	506	4140000	8181.82	Not Applicable	20	No	Available	Synthetic Demo Data
+BRI0301	Saran	Town Area	Residential	3 BHK	1896	7760000	4092.83	Unfurnished	4	Yes	Available	Synthetic Demo Data
+BRI0302	Saran	Station Road	Commercial	Not Applicable	1279	10760000	8412.82	Not Applicable	1	Yes	Available	Synthetic Demo Data
+BRI0303	Saran	Station Road	Residential Plot	Not Applicable	1574	1670000	1060.99	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0304	Saran	Station Road	Agricultural Land	Not Applicable	22003	3290000	149.53	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0305	Saran	Station Road	Industrial	Not Applicable	5716	14170000	2479.01	Not Applicable	17	Yes	Under Construction	Synthetic Demo Data
+BRI0306	Saran	Market Area	Residential	1 BHK	864	2500000	2893.52	Unfurnished	16	Yes	Available	Synthetic Demo Data
+BRI0307	Saran	Main Road	Residential	2 BHK	1187	4450000	3748.95	Semi-Furnished	19	Yes	Available	Synthetic Demo Data
+BRI0308	Saran	Main Road	Residential	3 BHK	1246	6620000	5313.0	Semi-Furnished	18	No	Available	Synthetic Demo Data
+BRI0309	Saran	Town Area	Commercial	Not Applicable	1269	10510000	8282.11	Not Applicable	17	No	Under Construction	Synthetic Demo Data
+BRI0310	Saran	Station Road	Residential Plot	Not Applicable	1903	4450000	2338.41	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0311	Sheikhpura	Town Area	Commercial	Not Applicable	1178	3450000	2928.69	Not Applicable	1	No	Available	Synthetic Demo Data
+BRI0312	Sheikhpura	Market Area	Residential Plot	Not Applicable	2883	3920000	1359.69	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0313	Sheikhpura	Station Road	Agricultural Land	Not Applicable	15242	2140000	140.4	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0314	Sheikhpura	Market Area	Industrial	Not Applicable	9032	9330000	1032.99	Not Applicable	11	No	Available	Synthetic Demo Data
+BRI0315	Sheikhpura	Main Road	Residential	1 BHK	788	1370000	1738.58	Furnished	14	Yes	Available	Synthetic Demo Data
+BRI0316	Sheikhpura	Station Road	Residential	2 BHK	998	3670000	3677.35	Semi-Furnished	19	Yes	Available	Synthetic Demo Data
+BRI0317	Sheikhpura	Town Area	Residential	3 BHK	1791	6850000	3824.68	Furnished	6	No	Sold	Synthetic Demo Data
+BRI0318	Sheikhpura	Market Area	Commercial	Not Applicable	881	4350000	4937.57	Not Applicable	2	No	Sold	Synthetic Demo Data
+BRI0319	Sheikhpura	Main Road	Residential Plot	Not Applicable	1781	2770000	1555.31	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0320	Sheikhpura	Station Road	Agricultural Land	Not Applicable	14219	1330000	93.54	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0321	Sheohar	Market Area	Residential Plot	Not Applicable	933	1680000	1800.64	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0322	Sheohar	Station Road	Agricultural Land	Not Applicable	13666	1660000	121.47	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0323	Sheohar	Station Road	Industrial	Not Applicable	3241	4600000	1419.32	Not Applicable	18	No	Available	Synthetic Demo Data
+BRI0324	Sheohar	Market Area	Residential	1 BHK	587	1140000	1942.08	Unfurnished	14	Yes	Under Construction	Synthetic Demo Data
+BRI0325	Sheohar	Market Area	Residential	2 BHK	1349	2540000	1882.88	Semi-Furnished	11	Yes	Under Construction	Synthetic Demo Data
+BRI0326	Sheohar	Market Area	Residential	3 BHK	1816	5490000	3023.13	Furnished	16	Yes	Available	Synthetic Demo Data
+BRI0327	Sheohar	Market Area	Commercial	Not Applicable	1711	6450000	3769.73	Not Applicable	15	Yes	Sold	Synthetic Demo Data
+BRI0328	Sheohar	Market Area	Residential Plot	Not Applicable	2243	4320000	1925.99	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0329	Sheohar	Station Road	Agricultural Land	Not Applicable	17876	2770000	154.96	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0330	Sheohar	Town Area	Industrial	Not Applicable	10811	23650000	2187.59	Not Applicable	17	No	Sold	Synthetic Demo Data
+BRI0331	Sitamarhi	Town Area	Agricultural Land	Not Applicable	5545	430000	77.55	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0332	Sitamarhi	Station Road	Industrial	Not Applicable	7540	17720000	2350.13	Not Applicable	20	No	Available	Synthetic Demo Data
+BRI0333	Sitamarhi	Town Area	Residential	1 BHK	885	2440000	2757.06	Unfurnished	18	Yes	Available	Synthetic Demo Data
+BRI0334	Sitamarhi	Main Road	Residential	2 BHK	937	2700000	2881.54	Semi-Furnished	19	Yes	Available	Synthetic Demo Data
+BRI0335	Sitamarhi	Station Road	Residential	3 BHK	1786	7770000	4350.5	Furnished	3	No	Available	Synthetic Demo Data
+BRI0336	Sitamarhi	Main Road	Commercial	Not Applicable	1107	3650000	3297.2	Not Applicable	6	No	Sold	Synthetic Demo Data
+BRI0337	Sitamarhi	Town Area	Residential Plot	Not Applicable	1465	2120000	1447.1	Not Applicable	0	No	Under Construction	Synthetic Demo Data
+BRI0338	Sitamarhi	Town Area	Agricultural Land	Not Applicable	22218	1750000	78.76	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0339	Sitamarhi	Market Area	Industrial	Not Applicable	11234	16300000	1450.95	Not Applicable	11	No	Under Construction	Synthetic Demo Data
+BRI0340	Sitamarhi	Market Area	Residential	1 BHK	676	1340000	1982.25	Furnished	9	No	Under Construction	Synthetic Demo Data
+BRI0341	Siwan	Main Road	Industrial	Not Applicable	10511	15580000	1482.26	Not Applicable	11	No	Under Construction	Synthetic Demo Data
+BRI0342	Siwan	Station Road	Residential	1 BHK	843	2320000	2752.08	Semi-Furnished	12	Yes	Under Construction	Synthetic Demo Data
+BRI0343	Siwan	Town Area	Residential	2 BHK	871	2250000	2583.24	Semi-Furnished	2	No	Sold	Synthetic Demo Data
+BRI0344	Siwan	Main Road	Residential	3 BHK	1419	3930000	2769.56	Semi-Furnished	17	Yes	Under Construction	Synthetic Demo Data
+BRI0345	Siwan	Market Area	Commercial	Not Applicable	1510	9720000	6437.09	Not Applicable	7	Yes	Available	Synthetic Demo Data
+BRI0346	Siwan	Station Road	Residential Plot	Not Applicable	1853	1350000	728.55	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0347	Siwan	Main Road	Agricultural Land	Not Applicable	20479	900000	43.95	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0348	Siwan	Town Area	Industrial	Not Applicable	11516	33000000	2865.58	Not Applicable	5	No	Sold	Synthetic Demo Data
+BRI0349	Siwan	Main Road	Residential	1 BHK	883	1730000	1959.23	Semi-Furnished	9	Yes	Under Construction	Synthetic Demo Data
+BRI0350	Siwan	Town Area	Residential	2 BHK	1183	3730000	3153.0	Unfurnished	17	Yes	Available	Synthetic Demo Data
+BRI0351	Supaul	Station Road	Residential	1 BHK	640	1830000	2859.38	Semi-Furnished	1	Yes	Sold	Synthetic Demo Data
+BRI0352	Supaul	Station Road	Residential	2 BHK	1298	2430000	1872.11	Unfurnished	9	No	Available	Synthetic Demo Data
+BRI0353	Supaul	Town Area	Residential	3 BHK	1665	7060000	4240.24	Unfurnished	17	Yes	Sold	Synthetic Demo Data
+BRI0354	Supaul	Town Area	Commercial	Not Applicable	808	2690000	3329.21	Not Applicable	3	Yes	Under Construction	Synthetic Demo Data
+BRI0355	Supaul	Station Road	Residential Plot	Not Applicable	1953	3310000	1694.83	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0356	Supaul	Market Area	Agricultural Land	Not Applicable	14667	1500000	102.27	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0357	Supaul	Town Area	Industrial	Not Applicable	9143	21010000	2297.93	Not Applicable	16	Yes	Under Construction	Synthetic Demo Data
+BRI0358	Supaul	Main Road	Residential	1 BHK	892	1440000	1614.35	Semi-Furnished	4	Yes	Under Construction	Synthetic Demo Data
+BRI0359	Supaul	Main Road	Residential	2 BHK	983	2450000	2492.37	Semi-Furnished	14	No	Under Construction	Synthetic Demo Data
+BRI0360	Supaul	Station Road	Residential	3 BHK	1467	5130000	3496.93	Furnished	7	No	Available	Synthetic Demo Data
+BRI0361	Vaishali	Station Road	Residential	2 BHK	931	3110000	3340.49	Unfurnished	16	Yes	Under Construction	Synthetic Demo Data
+BRI0362	Vaishali	Town Area	Residential	3 BHK	1576	7080000	4492.39	Furnished	7	Yes	Sold	Synthetic Demo Data
+BRI0363	Vaishali	Market Area	Commercial	Not Applicable	1781	16230000	9112.86	Not Applicable	11	No	Sold	Synthetic Demo Data
+BRI0364	Vaishali	Town Area	Residential Plot	Not Applicable	1913	4120000	2153.69	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0365	Vaishali	Main Road	Agricultural Land	Not Applicable	22307	2790000	125.07	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0366	Vaishali	Market Area	Industrial	Not Applicable	3511	10640000	3030.48	Not Applicable	16	Yes	Available	Synthetic Demo Data
+BRI0367	Vaishali	Main Road	Residential	1 BHK	717	2580000	3598.33	Furnished	14	No	Available	Synthetic Demo Data
+BRI0368	Vaishali	Town Area	Residential	2 BHK	1310	4700000	3587.79	Semi-Furnished	1	No	Available	Synthetic Demo Data
+BRI0369	Vaishali	Town Area	Residential	3 BHK	1777	5100000	2870.01	Unfurnished	14	Yes	Under Construction	Synthetic Demo Data
+BRI0370	Vaishali	Town Area	Commercial	Not Applicable	771	6240000	8093.39	Not Applicable	6	Yes	Available	Synthetic Demo Data
+BRI0371	West Champaran	Main Road	Residential	3 BHK	1552	6410000	4130.15	Furnished	17	No	Available	Synthetic Demo Data
+BRI0372	West Champaran	Town Area	Commercial	Not Applicable	837	4130000	4934.29	Not Applicable	4	No	Sold	Synthetic Demo Data
+BRI0373	West Champaran	Town Area	Residential Plot	Not Applicable	2737	6050000	2210.45	Not Applicable	0	No	Sold	Synthetic Demo Data
+BRI0374	West Champaran	Station Road	Agricultural Land	Not Applicable	7629	910000	119.28	Not Applicable	0	No	Available	Synthetic Demo Data
+BRI0375	West Champaran	Market Area	Industrial	Not Applicable	4443	5470000	1231.15	Not Applicable	17	Yes	Sold	Synthetic Demo Data
+BRI0376	West Champaran	Market Area	Residential	1 BHK	551	1640000	2976.41	Semi-Furnished	9	No	Sold	Synthetic Demo Data
+BRI0377	West Champaran	Main Road	Residential	2 BHK	976	2950000	3022.54	Semi-Furnished	4	Yes	Available	Synthetic Demo Data
+BRI0378	West Champaran	Main Road	Residential	3 BHK	1876	6400000	3411.51	Furnished	0	Yes	Available	Synthetic Demo Data
+BRI0379	West Champaran	Main Road	Commercial	Not Applicable	1466	4390000	2994.54	Not Applicable	19	Yes	Available	Synthetic Demo Data
+BRI0380	West Champaran	Main Road	Residential Plot	Not Applicable	2547	3670000	1440.91	Not Applicable	0	No	Available	Synthetic Demo Data

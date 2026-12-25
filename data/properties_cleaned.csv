@@ -1,0 +1,381 @@
+property_id,district_name,location,property_type,bhk,area_sqft,price_inr,price_per_sqft,furnishing,property_age_years,parking,status,data_source
+1,Patna,Patna City,Residential Plot,1,1792,5094656,2843,Furnished,18,No,Available,Synthetic Demo Data
+2,Patna,Patna City,Agricultural Land,2,2544,7174080,2820,Semi-Furnished,4,Yes,Sold,Synthetic Demo Data
+3,Patna,Patna City,Industrial,4,2894,8548876,2954,Semi-Furnished,7,Yes,Sold,Synthetic Demo Data
+4,Patna,Patna City,Residential,1,872,3745240,4295,Furnished,20,Yes,Sold,Synthetic Demo Data
+5,Patna,Patna City,Agricultural Land,4,2942,4295320,1460,Unfurnished,14,No,Available,Synthetic Demo Data
+6,Patna,Patna City,Industrial,3,969,3868248,3992,Unfurnished,10,Yes,Sold,Synthetic Demo Data
+7,Patna,Patna City,Agricultural Land,1,2280,4211160,1847,Unfurnished,8,Yes,Available,Synthetic Demo Data
+8,Patna,Patna City,Industrial,2,1722,8002134,4647,Furnished,11,Yes,Available,Synthetic Demo Data
+9,Patna,Patna City,Agricultural Land,1,2953,7462231,2527,Furnished,11,No,Available,Synthetic Demo Data
+10,Patna,Patna City,Industrial,1,737,1611082,2186,Furnished,15,Yes,Available,Synthetic Demo Data
+11,Patna,Patna City,Agricultural Land,2,1025,3999550,3902,Semi-Furnished,16,No,Available,Synthetic Demo Data
+12,Patna,Patna City,Commercial,3,2708,11625444,4293,Semi-Furnished,20,No,Sold,Synthetic Demo Data
+13,Patna,Patna City,Residential,2,2619,7985331,3049,Furnished,2,No,Available,Synthetic Demo Data
+14,Patna,Patna City,Commercial,2,2909,10088412,3468,Furnished,2,Yes,Available,Synthetic Demo Data
+15,Patna,Patna City,Residential,3,776,3808608,4908,Furnished,16,Yes,Sold,Synthetic Demo Data
+16,Patna,Patna City,Industrial,2,2488,5167576,2077,Unfurnished,18,No,Available,Synthetic Demo Data
+17,Patna,Patna City,Agricultural Land,2,2437,10983559,4507,Furnished,3,No,Sold,Synthetic Demo Data
+18,Patna,Patna City,Agricultural Land,1,2234,6440622,2883,Unfurnished,20,Yes,Available,Synthetic Demo Data
+19,Patna,Patna City,Residential Plot,1,2149,8987118,4182,Furnished,6,Yes,Sold,Synthetic Demo Data
+20,Patna,Patna City,Commercial,3,1074,3144672,2928,Semi-Furnished,7,Yes,Sold,Synthetic Demo Data
+21,Patna,Patna City,Residential,1,2754,4409154,1601,Furnished,7,Yes,Sold,Synthetic Demo Data
+22,Patna,Patna City,Commercial,4,2489,7892619,3171,Furnished,5,No,Available,Synthetic Demo Data
+23,Patna,Patna City,Agricultural Land,3,2099,4798314,2286,Semi-Furnished,17,No,Available,Synthetic Demo Data
+24,Patna,Patna City,Commercial,1,1277,3083955,2415,Unfurnished,17,Yes,Sold,Synthetic Demo Data
+25,Patna,Patna City,Industrial,4,734,1031270,1405,Unfurnished,16,Yes,Available,Synthetic Demo Data
+26,Patna,Patna City,Commercial,1,2580,3942240,1528,Unfurnished,2,Yes,Sold,Synthetic Demo Data
+27,Patna,Patna City,Industrial,2,991,4802386,4846,Unfurnished,19,Yes,Available,Synthetic Demo Data
+28,Patna,Patna City,Industrial,3,2217,8628564,3892,Semi-Furnished,6,No,Available,Synthetic Demo Data
+29,Patna,Patna City,Commercial,3,1587,4476927,2821,Semi-Furnished,10,Yes,Available,Synthetic Demo Data
+30,Patna,Patna City,Industrial,1,2377,8899488,3744,Furnished,17,Yes,Sold,Synthetic Demo Data
+31,Patna,Patna City,Residential,2,1042,2739418,2629,Semi-Furnished,9,Yes,Sold,Synthetic Demo Data
+32,Patna,Patna City,Residential Plot,1,2725,11120725,4081,Unfurnished,17,No,Available,Synthetic Demo Data
+33,Patna,Patna City,Residential,1,1050,2397150,2283,Unfurnished,17,Yes,Sold,Synthetic Demo Data
+34,Patna,Patna City,Commercial,3,1654,6081758,3677,Furnished,20,No,Sold,Synthetic Demo Data
+35,Patna,Patna City,Residential,1,1528,7499424,4908,Unfurnished,13,No,Available,Synthetic Demo Data
+36,Patna,Patna City,Commercial,3,514,1318924,2566,Furnished,14,No,Available,Synthetic Demo Data
+37,Patna,Patna City,Commercial,1,958,1444664,1508,Semi-Furnished,18,Yes,Sold,Synthetic Demo Data
+38,Patna,Patna City,Residential Plot,3,1022,1401162,1371,Furnished,11,Yes,Available,Synthetic Demo Data
+39,Patna,Patna City,Industrial,4,921,2438808,2648,Unfurnished,4,Yes,Available,Synthetic Demo Data
+40,Patna,Patna City,Agricultural Land,1,1225,5892250,4810,Furnished,10,No,Available,Synthetic Demo Data
+41,Patna,Patna City,Residential,4,1592,2948384,1852,Furnished,15,Yes,Available,Synthetic Demo Data
+42,Patna,Patna City,Residential Plot,2,2385,6277320,2632,Furnished,0,Yes,Sold,Synthetic Demo Data
+43,Patna,Patna City,Residential,3,1844,4316804,2341,Semi-Furnished,20,No,Sold,Synthetic Demo Data
+44,Patna,Patna City,Residential Plot,2,613,1024936,1672,Unfurnished,8,Yes,Available,Synthetic Demo Data
+45,Patna,Patna City,Residential Plot,3,2943,8767197,2979,Semi-Furnished,19,Yes,Sold,Synthetic Demo Data
+46,Muzaffarpur,Muzaffarpur City,Residential Plot,1,2861,5659058,1978,Unfurnished,13,Yes,Available,Synthetic Demo Data
+47,Muzaffarpur,Muzaffarpur City,Residential,3,1991,5905306,2966,Unfurnished,10,Yes,Sold,Synthetic Demo Data
+48,Muzaffarpur,Muzaffarpur City,Agricultural Land,3,2577,6354882,2466,Semi-Furnished,9,Yes,Available,Synthetic Demo Data
+49,Muzaffarpur,Muzaffarpur City,Agricultural Land,2,2222,8716906,3923,Unfurnished,18,No,Sold,Synthetic Demo Data
+50,Muzaffarpur,Muzaffarpur City,Residential,3,2744,12660816,4614,Semi-Furnished,6,No,Sold,Synthetic Demo Data
+51,Muzaffarpur,Muzaffarpur City,Agricultural Land,2,2404,7233636,3009,Unfurnished,15,Yes,Available,Synthetic Demo Data
+52,Muzaffarpur,Muzaffarpur City,Industrial,3,1662,5502882,3311,Furnished,7,No,Available,Synthetic Demo Data
+53,Muzaffarpur,Muzaffarpur City,Residential,1,1315,2370945,1803,Furnished,15,Yes,Sold,Synthetic Demo Data
+54,Muzaffarpur,Muzaffarpur City,Industrial,2,2197,10609313,4829,Unfurnished,12,No,Sold,Synthetic Demo Data
+55,Muzaffarpur,Muzaffarpur City,Residential,1,1499,2704196,1804,Semi-Furnished,7,Yes,Sold,Synthetic Demo Data
+56,Muzaffarpur,Muzaffarpur City,Commercial,1,705,2455515,3483,Semi-Furnished,4,No,Sold,Synthetic Demo Data
+57,Muzaffarpur,Muzaffarpur City,Industrial,4,2312,8575208,3709,Unfurnished,14,Yes,Sold,Synthetic Demo Data
+58,Muzaffarpur,Muzaffarpur City,Commercial,3,2343,5297523,2261,Unfurnished,15,Yes,Sold,Synthetic Demo Data
+59,Muzaffarpur,Muzaffarpur City,Residential Plot,2,2301,3490617,1517,Semi-Furnished,10,No,Available,Synthetic Demo Data
+60,Muzaffarpur,Muzaffarpur City,Commercial,4,1066,1936922,1817,Unfurnished,4,Yes,Available,Synthetic Demo Data
+61,Muzaffarpur,Muzaffarpur City,Residential Plot,4,2199,6308931,2869,Semi-Furnished,1,Yes,Sold,Synthetic Demo Data
+62,Muzaffarpur,Muzaffarpur City,Industrial,1,2095,10278070,4906,Unfurnished,12,No,Available,Synthetic Demo Data
+63,Muzaffarpur,Muzaffarpur City,Agricultural Land,4,1940,4700620,2423,Unfurnished,17,Yes,Sold,Synthetic Demo Data
+64,Muzaffarpur,Muzaffarpur City,Agricultural Land,4,1398,3239166,2317,Furnished,12,No,Sold,Synthetic Demo Data
+65,Muzaffarpur,Muzaffarpur City,Agricultural Land,2,1176,5458992,4642,Unfurnished,17,Yes,Sold,Synthetic Demo Data
+66,Muzaffarpur,Muzaffarpur City,Residential,1,2924,10266164,3511,Unfurnished,13,Yes,Sold,Synthetic Demo Data
+67,Muzaffarpur,Muzaffarpur City,Residential Plot,4,1244,1747820,1405,Semi-Furnished,6,No,Sold,Synthetic Demo Data
+68,Muzaffarpur,Muzaffarpur City,Agricultural Land,3,1882,8124594,4317,Semi-Furnished,8,Yes,Sold,Synthetic Demo Data
+69,Muzaffarpur,Muzaffarpur City,Industrial,1,579,2471172,4268,Semi-Furnished,7,Yes,Available,Synthetic Demo Data
+70,Muzaffarpur,Muzaffarpur City,Commercial,1,627,1386924,2212,Unfurnished,4,Yes,Available,Synthetic Demo Data
+71,Muzaffarpur,Muzaffarpur City,Residential,2,2439,9614538,3942,Semi-Furnished,8,No,Available,Synthetic Demo Data
+72,Muzaffarpur,Muzaffarpur City,Residential,2,2981,10990947,3687,Semi-Furnished,3,Yes,Sold,Synthetic Demo Data
+73,Muzaffarpur,Muzaffarpur City,Agricultural Land,4,2858,11357692,3974,Unfurnished,6,Yes,Available,Synthetic Demo Data
+74,Muzaffarpur,Muzaffarpur City,Residential Plot,1,917,3718435,4055,Unfurnished,1,No,Sold,Synthetic Demo Data
+75,Muzaffarpur,Muzaffarpur City,Industrial,3,2017,2989194,1482,Furnished,13,No,Available,Synthetic Demo Data
+76,Muzaffarpur,Muzaffarpur City,Agricultural Land,2,2275,6103825,2683,Semi-Furnished,5,No,Sold,Synthetic Demo Data
+77,Muzaffarpur,Muzaffarpur City,Industrial,3,2404,7173536,2984,Semi-Furnished,7,Yes,Sold,Synthetic Demo Data
+78,Muzaffarpur,Muzaffarpur City,Agricultural Land,4,2346,5156508,2198,Semi-Furnished,0,No,Sold,Synthetic Demo Data
+79,Muzaffarpur,Muzaffarpur City,Commercial,3,1244,3977068,3197,Semi-Furnished,10,No,Sold,Synthetic Demo Data
+80,Muzaffarpur,Muzaffarpur City,Industrial,2,2776,3445016,1241,Furnished,7,No,Sold,Synthetic Demo Data
+81,Gaya,Gaya City,Commercial,4,2774,11942070,4305,Unfurnished,15,No,Available,Synthetic Demo Data
+82,Gaya,Gaya City,Commercial,4,881,2118805,2405,Unfurnished,7,No,Sold,Synthetic Demo Data
+83,Gaya,Gaya City,Industrial,3,2438,8452546,3467,Semi-Furnished,17,No,Sold,Synthetic Demo Data
+84,Gaya,Gaya City,Residential Plot,3,2358,5444622,2309,Furnished,3,Yes,Sold,Synthetic Demo Data
+85,Gaya,Gaya City,Industrial,2,989,4195338,4242,Furnished,6,No,Sold,Synthetic Demo Data
+86,Gaya,Gaya City,Industrial,3,2914,12568082,4313,Furnished,6,No,Available,Synthetic Demo Data
+87,Gaya,Gaya City,Residential Plot,1,1978,3825452,1934,Unfurnished,17,Yes,Sold,Synthetic Demo Data
+88,Gaya,Gaya City,Industrial,3,686,976178,1423,Unfurnished,4,No,Available,Synthetic Demo Data
+89,Gaya,Gaya City,Residential Plot,4,550,1953050,3551,Semi-Furnished,14,No,Available,Synthetic Demo Data
+90,Gaya,Gaya City,Agricultural Land,1,710,1586140,2234,Furnished,12,No,Available,Synthetic Demo Data
+91,Gaya,Gaya City,Residential,2,2863,10816414,3778,Furnished,18,No,Available,Synthetic Demo Data
+92,Gaya,Gaya City,Industrial,4,1516,2554460,1685,Unfurnished,19,Yes,Sold,Synthetic Demo Data
+93,Gaya,Gaya City,Agricultural Land,3,2345,11539745,4921,Unfurnished,13,No,Available,Synthetic Demo Data
+94,Gaya,Gaya City,Residential,2,2997,12680307,4231,Unfurnished,6,No,Available,Synthetic Demo Data
+95,Gaya,Gaya City,Commercial,1,1143,2494026,2182,Furnished,0,No,Sold,Synthetic Demo Data
+96,Gaya,Gaya City,Residential Plot,1,2932,9159568,3124,Furnished,9,No,Sold,Synthetic Demo Data
+97,Gaya,Gaya City,Commercial,3,791,3175865,4015,Unfurnished,18,Yes,Sold,Synthetic Demo Data
+98,Gaya,Gaya City,Commercial,2,970,3327100,3430,Semi-Furnished,4,Yes,Available,Synthetic Demo Data
+99,Gaya,Gaya City,Residential Plot,3,1179,5241834,4446,Semi-Furnished,3,No,Sold,Synthetic Demo Data
+100,Gaya,Gaya City,Industrial,4,2148,4972620,2315,Semi-Furnished,2,Yes,Sold,Synthetic Demo Data
+101,Gaya,Gaya City,Residential Plot,1,1820,6683040,3672,Furnished,7,Yes,Sold,Synthetic Demo Data
+102,Gaya,Gaya City,Commercial,4,2860,3901040,1364,Unfurnished,20,No,Sold,Synthetic Demo Data
+103,Gaya,Gaya City,Agricultural Land,4,1243,4471071,3597,Furnished,15,No,Sold,Synthetic Demo Data
+104,Gaya,Gaya City,Residential,2,1865,4690475,2515,Semi-Furnished,13,No,Sold,Synthetic Demo Data
+105,Gaya,Gaya City,Industrial,1,2140,9698480,4532,Semi-Furnished,2,No,Sold,Synthetic Demo Data
+106,Gaya,Gaya City,Agricultural Land,1,1824,3053376,1674,Unfurnished,17,No,Sold,Synthetic Demo Data
+107,Gaya,Gaya City,Industrial,3,722,1420896,1968,Unfurnished,15,No,Available,Synthetic Demo Data
+108,Gaya,Gaya City,Industrial,2,1333,3056569,2293,Semi-Furnished,14,No,Available,Synthetic Demo Data
+109,Bhojpur,Bhojpur City,Industrial,2,618,2336040,3780,Unfurnished,5,No,Available,Synthetic Demo Data
+110,Bhojpur,Bhojpur City,Residential,2,2762,7929702,2871,Furnished,14,Yes,Available,Synthetic Demo Data
+111,Bhojpur,Bhojpur City,Residential Plot,3,2541,10507035,4135,Semi-Furnished,15,No,Available,Synthetic Demo Data
+112,Bhojpur,Bhojpur City,Commercial,4,2370,8193090,3457,Furnished,19,Yes,Available,Synthetic Demo Data
+113,Bhojpur,Bhojpur City,Agricultural Land,3,1631,7117684,4364,Unfurnished,8,Yes,Sold,Synthetic Demo Data
+114,Bhojpur,Bhojpur City,Industrial,4,1722,7972860,4630,Furnished,14,No,Sold,Synthetic Demo Data
+115,Bhojpur,Bhojpur City,Industrial,4,1861,6439060,3460,Semi-Furnished,10,Yes,Available,Synthetic Demo Data
+116,Bhojpur,Bhojpur City,Commercial,4,2842,7866656,2768,Furnished,10,No,Sold,Synthetic Demo Data
+117,Bhojpur,Bhojpur City,Commercial,4,2081,8153358,3918,Furnished,4,No,Available,Synthetic Demo Data
+118,Bhojpur,Bhojpur City,Industrial,4,2303,3703224,1608,Furnished,4,No,Available,Synthetic Demo Data
+119,Bhojpur,Bhojpur City,Residential Plot,3,806,2517138,3123,Unfurnished,12,Yes,Sold,Synthetic Demo Data
+120,Bhojpur,Bhojpur City,Residential Plot,4,2685,7399860,2756,Unfurnished,1,Yes,Available,Synthetic Demo Data
+121,Bhojpur,Bhojpur City,Residential,4,1677,3573687,2131,Furnished,20,Yes,Sold,Synthetic Demo Data
+122,Bhojpur,Bhojpur City,Residential Plot,1,1181,4773602,4042,Furnished,10,Yes,Sold,Synthetic Demo Data
+123,Bhojpur,Bhojpur City,Agricultural Land,2,1968,5382480,2735,Furnished,16,No,Available,Synthetic Demo Data
+124,Bhojpur,Bhojpur City,Residential,4,1196,2292732,1917,Unfurnished,7,No,Available,Synthetic Demo Data
+125,Bhojpur,Bhojpur City,Residential Plot,4,1451,4480688,3088,Semi-Furnished,0,No,Sold,Synthetic Demo Data
+126,Bhojpur,Bhojpur City,Residential,4,2738,5057086,1847,Semi-Furnished,18,No,Sold,Synthetic Demo Data
+127,Bhojpur,Bhojpur City,Residential Plot,2,1524,4680204,3071,Semi-Furnished,15,Yes,Available,Synthetic Demo Data
+128,Bhojpur,Bhojpur City,Residential Plot,3,2062,7303604,3542,Unfurnished,9,Yes,Sold,Synthetic Demo Data
+129,Nalanda,Nalanda City,Industrial,1,1624,2002392,1233,Unfurnished,15,No,Available,Synthetic Demo Data
+130,Nalanda,Nalanda City,Residential Plot,2,2986,13389224,4484,Unfurnished,6,No,Available,Synthetic Demo Data
+131,Nalanda,Nalanda City,Residential,3,897,4395300,4900,Semi-Furnished,1,No,Available,Synthetic Demo Data
+132,Nalanda,Nalanda City,Residential Plot,3,869,4279825,4925,Unfurnished,13,Yes,Available,Synthetic Demo Data
+133,Nalanda,Nalanda City,Industrial,3,1041,4602261,4421,Unfurnished,16,No,Available,Synthetic Demo Data
+134,Nalanda,Nalanda City,Agricultural Land,3,1552,7671536,4943,Unfurnished,10,Yes,Sold,Synthetic Demo Data
+135,Nalanda,Nalanda City,Commercial,4,808,1435008,1776,Unfurnished,11,Yes,Sold,Synthetic Demo Data
+136,Nalanda,Nalanda City,Industrial,1,557,1271631,2283,Semi-Furnished,11,No,Sold,Synthetic Demo Data
+137,Nalanda,Nalanda City,Commercial,4,2021,3320503,1643,Furnished,19,No,Available,Synthetic Demo Data
+138,Nalanda,Nalanda City,Agricultural Land,3,758,2881916,3802,Unfurnished,13,Yes,Available,Synthetic Demo Data
+139,Nalanda,Nalanda City,Residential Plot,4,685,926120,1352,Furnished,3,Yes,Available,Synthetic Demo Data
+140,Nalanda,Nalanda City,Residential Plot,4,2091,6394278,3058,Unfurnished,4,No,Available,Synthetic Demo Data
+141,Nalanda,Nalanda City,Agricultural Land,3,2504,9317384,3721,Furnished,11,Yes,Sold,Synthetic Demo Data
+142,Nalanda,Nalanda City,Residential Plot,1,2321,5029607,2167,Unfurnished,11,No,Available,Synthetic Demo Data
+143,Nalanda,Nalanda City,Commercial,1,2130,4962900,2330,Semi-Furnished,2,Yes,Available,Synthetic Demo Data
+144,Nalanda,Nalanda City,Residential Plot,2,707,3126354,4422,Furnished,18,Yes,Available,Synthetic Demo Data
+145,Nalanda,Nalanda City,Industrial,2,2770,5672960,2048,Furnished,10,Yes,Available,Synthetic Demo Data
+146,Nalanda,Nalanda City,Commercial,2,1635,7710660,4716,Unfurnished,8,Yes,Available,Synthetic Demo Data
+147,Buxar,Buxar City,Residential,3,605,1052095,1739,Furnished,18,No,Available,Synthetic Demo Data
+148,Buxar,Buxar City,Residential,2,1213,2772918,2286,Unfurnished,13,Yes,Available,Synthetic Demo Data
+149,Buxar,Buxar City,Residential Plot,1,2450,7438200,3036,Semi-Furnished,16,Yes,Available,Synthetic Demo Data
+150,Buxar,Buxar City,Agricultural Land,1,2635,6416225,2435,Furnished,15,No,Sold,Synthetic Demo Data
+151,Buxar,Buxar City,Agricultural Land,1,942,3021936,3208,Furnished,10,Yes,Available,Synthetic Demo Data
+152,Buxar,Buxar City,Industrial,3,1016,2363216,2326,Semi-Furnished,19,No,Sold,Synthetic Demo Data
+153,Buxar,Buxar City,Agricultural Land,1,2570,9455030,3679,Unfurnished,3,Yes,Sold,Synthetic Demo Data
+154,Buxar,Buxar City,Commercial,4,2349,11362113,4837,Semi-Furnished,14,No,Sold,Synthetic Demo Data
+155,Buxar,Buxar City,Agricultural Land,3,889,2204720,2480,Unfurnished,8,No,Available,Synthetic Demo Data
+156,Buxar,Buxar City,Residential,1,2442,3599508,1474,Furnished,13,Yes,Sold,Synthetic Demo Data
+157,Buxar,Buxar City,Residential,3,1032,3589296,3478,Unfurnished,3,No,Sold,Synthetic Demo Data
+158,Buxar,Buxar City,Residential,3,2232,10613160,4755,Unfurnished,9,No,Available,Synthetic Demo Data
+159,Araria,Araria City,Commercial,2,2867,9398026,3278,Unfurnished,15,Yes,Available,Synthetic Demo Data
+160,Araria,Araria City,Industrial,3,1934,9016308,4662,Furnished,8,Yes,Sold,Synthetic Demo Data
+161,Araria,Araria City,Industrial,1,2797,12147371,4343,Unfurnished,8,Yes,Available,Synthetic Demo Data
+162,Araria,Araria City,Residential Plot,3,1619,6602282,4078,Semi-Furnished,0,Yes,Available,Synthetic Demo Data
+163,Arwal,Arwal City,Agricultural Land,1,2819,10971548,3892,Furnished,20,Yes,Available,Synthetic Demo Data
+164,Arwal,Arwal City,Agricultural Land,4,2672,5560432,2081,Semi-Furnished,10,Yes,Sold,Synthetic Demo Data
+165,Arwal,Arwal City,Residential Plot,1,1776,7379280,4155,Furnished,4,Yes,Available,Synthetic Demo Data
+166,Aurangabad,Aurangabad City,Agricultural Land,4,834,1929876,2314,Semi-Furnished,19,No,Sold,Synthetic Demo Data
+167,Aurangabad,Aurangabad City,Industrial,1,1618,3368676,2082,Semi-Furnished,13,Yes,Sold,Synthetic Demo Data
+168,Aurangabad,Aurangabad City,Industrial,3,2929,9352297,3193,Furnished,7,No,Available,Synthetic Demo Data
+169,Aurangabad,Aurangabad City,Residential Plot,2,531,1081647,2037,Furnished,8,No,Sold,Synthetic Demo Data
+170,Aurangabad,Aurangabad City,Agricultural Land,4,991,1219921,1231,Furnished,4,No,Available,Synthetic Demo Data
+171,Aurangabad,Aurangabad City,Residential Plot,1,2549,8890912,3488,Semi-Furnished,1,No,Available,Synthetic Demo Data
+172,Aurangabad,Aurangabad City,Residential,3,2383,11850659,4973,Unfurnished,13,No,Sold,Synthetic Demo Data
+173,Aurangabad,Aurangabad City,Agricultural Land,1,1685,2815635,1671,Semi-Furnished,5,No,Sold,Synthetic Demo Data
+174,Aurangabad,Aurangabad City,Residential,2,860,2569680,2988,Semi-Furnished,18,No,Available,Synthetic Demo Data
+175,Aurangabad,Aurangabad City,Residential Plot,3,2121,10106565,4765,Furnished,10,Yes,Available,Synthetic Demo Data
+176,Banka,Banka City,Residential,2,2590,9823870,3793,Semi-Furnished,11,Yes,Available,Synthetic Demo Data
+177,Banka,Banka City,Residential Plot,2,921,1656879,1799,Furnished,19,Yes,Available,Synthetic Demo Data
+178,Banka,Banka City,Agricultural Land,4,1225,5347125,4365,Unfurnished,18,No,Sold,Synthetic Demo Data
+179,Banka,Banka City,Agricultural Land,1,1794,3261492,1818,Semi-Furnished,14,No,Sold,Synthetic Demo Data
+180,Banka,Banka City,Residential Plot,1,2922,4178460,1430,Semi-Furnished,14,No,Available,Synthetic Demo Data
+181,Banka,Banka City,Residential Plot,1,733,1986430,2710,Unfurnished,2,No,Sold,Synthetic Demo Data
+182,Banka,Banka City,Residential,4,2877,9983190,3470,Unfurnished,20,Yes,Sold,Synthetic Demo Data
+183,Begusarai,Begusarai City,Industrial,2,2978,9374744,3148,Furnished,14,Yes,Sold,Synthetic Demo Data
+184,Begusarai,Begusarai City,Commercial,1,845,2759770,3266,Furnished,14,No,Available,Synthetic Demo Data
+185,Begusarai,Begusarai City,Residential Plot,4,1990,5426730,2727,Semi-Furnished,10,Yes,Sold,Synthetic Demo Data
+186,Begusarai,Begusarai City,Residential,4,769,1960950,2550,Semi-Furnished,8,Yes,Sold,Synthetic Demo Data
+187,Begusarai,Begusarai City,Commercial,3,833,2987138,3586,Semi-Furnished,20,No,Available,Synthetic Demo Data
+188,Begusarai,Begusarai City,Residential,3,2937,12050511,4103,Unfurnished,12,No,Available,Synthetic Demo Data
+189,Begusarai,Begusarai City,Agricultural Land,3,2656,4201792,1582,Furnished,11,No,Available,Synthetic Demo Data
+190,Begusarai,Begusarai City,Agricultural Land,2,1377,3578823,2599,Furnished,4,Yes,Available,Synthetic Demo Data
+191,Bhagalpur,Bhagalpur City,Residential,1,1711,7969838,4658,Unfurnished,10,Yes,Sold,Synthetic Demo Data
+192,Bhagalpur,Bhagalpur City,Commercial,2,1131,2108184,1864,Unfurnished,14,Yes,Sold,Synthetic Demo Data
+193,Bhagalpur,Bhagalpur City,Commercial,4,1992,7908240,3970,Unfurnished,9,No,Available,Synthetic Demo Data
+194,Bhagalpur,Bhagalpur City,Residential Plot,4,2687,5854973,2179,Furnished,11,No,Sold,Synthetic Demo Data
+195,Bhagalpur,Bhagalpur City,Agricultural Land,4,1654,7256098,4387,Furnished,6,Yes,Sold,Synthetic Demo Data
+196,Bhagalpur,Bhagalpur City,Agricultural Land,3,713,2727938,3826,Unfurnished,3,Yes,Sold,Synthetic Demo Data
+197,Bhagalpur,Bhagalpur City,Commercial,3,843,3645975,4325,Semi-Furnished,16,Yes,Sold,Synthetic Demo Data
+198,Darbhanga,Darbhanga City,Commercial,4,875,4312875,4929,Semi-Furnished,0,No,Available,Synthetic Demo Data
+199,Darbhanga,Darbhanga City,Residential Plot,2,2123,6912488,3256,Semi-Furnished,2,No,Available,Synthetic Demo Data
+200,Darbhanga,Darbhanga City,Residential,3,615,1540575,2505,Furnished,4,Yes,Sold,Synthetic Demo Data
+201,Darbhanga,Darbhanga City,Commercial,4,2435,9864185,4051,Semi-Furnished,19,Yes,Available,Synthetic Demo Data
+202,Darbhanga,Darbhanga City,Commercial,2,577,1297096,2248,Unfurnished,19,No,Available,Synthetic Demo Data
+203,East Champaran,East Champaran City,Residential Plot,1,1680,3650640,2173,Furnished,7,No,Sold,Synthetic Demo Data
+204,East Champaran,East Champaran City,Agricultural Land,1,757,1252078,1654,Unfurnished,16,Yes,Available,Synthetic Demo Data
+205,East Champaran,East Champaran City,Residential,3,1693,5007894,2958,Furnished,18,No,Available,Synthetic Demo Data
+206,East Champaran,East Champaran City,Residential Plot,1,850,2842400,3344,Unfurnished,17,Yes,Sold,Synthetic Demo Data
+207,East Champaran,East Champaran City,Agricultural Land,3,2425,3341650,1378,Semi-Furnished,0,No,Available,Synthetic Demo Data
+208,Jamui,Jamui City,Residential,3,1912,4181544,2187,Furnished,1,No,Sold,Synthetic Demo Data
+209,Jamui,Jamui City,Agricultural Land,4,1217,5599417,4601,Unfurnished,5,Yes,Available,Synthetic Demo Data
+210,Jamui,Jamui City,Residential Plot,2,2374,3207274,1351,Furnished,6,Yes,Sold,Synthetic Demo Data
+211,Jamui,Jamui City,Agricultural Land,4,1770,5860470,3311,Semi-Furnished,1,Yes,Sold,Synthetic Demo Data
+212,Jamui,Jamui City,Residential,3,1962,9282222,4731,Semi-Furnished,3,No,Sold,Synthetic Demo Data
+213,Jamui,Jamui City,Agricultural Land,4,2138,9073672,4244,Semi-Furnished,5,No,Sold,Synthetic Demo Data
+214,Jamui,Jamui City,Industrial,3,2004,9989940,4985,Furnished,13,Yes,Sold,Synthetic Demo Data
+215,Jamui,Jamui City,Commercial,3,2967,13553256,4568,Semi-Furnished,3,Yes,Sold,Synthetic Demo Data
+216,Jamui,Jamui City,Agricultural Land,4,1710,4198050,2455,Furnished,14,No,Sold,Synthetic Demo Data
+217,Jehanabad,Jehanabad City,Residential Plot,4,673,2811121,4177,Semi-Furnished,20,Yes,Available,Synthetic Demo Data
+218,Jehanabad,Jehanabad City,Industrial,2,2163,5814144,2688,Furnished,4,No,Available,Synthetic Demo Data
+219,Jehanabad,Jehanabad City,Commercial,3,1017,1500075,1475,Semi-Furnished,12,Yes,Available,Synthetic Demo Data
+220,Kaimur,Kaimur City,Residential Plot,4,2342,6367898,2719,Furnished,18,Yes,Sold,Synthetic Demo Data
+221,Kaimur,Kaimur City,Residential Plot,2,2130,5297310,2487,Furnished,0,Yes,Sold,Synthetic Demo Data
+222,Kaimur,Kaimur City,Industrial,1,2620,7296700,2785,Semi-Furnished,8,No,Available,Synthetic Demo Data
+223,Kaimur,Kaimur City,Agricultural Land,2,1669,6746098,4042,Furnished,4,Yes,Sold,Synthetic Demo Data
+224,Kaimur,Kaimur City,Agricultural Land,1,1207,5890160,4880,Unfurnished,10,No,Available,Synthetic Demo Data
+225,Kaimur,Kaimur City,Residential Plot,3,2752,9411840,3420,Furnished,20,Yes,Sold,Synthetic Demo Data
+226,Katihar,Katihar City,Residential,2,2583,5470794,2118,Furnished,7,No,Available,Synthetic Demo Data
+227,Katihar,Katihar City,Industrial,3,1978,6861682,3469,Semi-Furnished,17,Yes,Available,Synthetic Demo Data
+228,Katihar,Katihar City,Agricultural Land,4,769,1896354,2466,Unfurnished,13,No,Available,Synthetic Demo Data
+229,Katihar,Katihar City,Residential,4,1013,2530474,2498,Semi-Furnished,16,No,Available,Synthetic Demo Data
+230,Khagaria,Khagaria City,Industrial,2,2758,10535560,3820,Furnished,13,Yes,Available,Synthetic Demo Data
+231,Khagaria,Khagaria City,Residential Plot,2,2622,4787772,1826,Furnished,10,Yes,Sold,Synthetic Demo Data
+232,Khagaria,Khagaria City,Residential Plot,1,2625,12770625,4865,Semi-Furnished,6,No,Available,Synthetic Demo Data
+233,Khagaria,Khagaria City,Industrial,1,1740,6465840,3716,Unfurnished,20,Yes,Available,Synthetic Demo Data
+234,Khagaria,Khagaria City,Industrial,3,1201,4681498,3898,Unfurnished,1,Yes,Available,Synthetic Demo Data
+235,Khagaria,Khagaria City,Industrial,3,686,2625322,3827,Unfurnished,6,No,Available,Synthetic Demo Data
+236,Khagaria,Khagaria City,Industrial,3,2539,12291299,4841,Unfurnished,9,No,Available,Synthetic Demo Data
+237,Kishanganj,Kishanganj City,Agricultural Land,1,2163,5230134,2418,Unfurnished,1,Yes,Sold,Synthetic Demo Data
+238,Kishanganj,Kishanganj City,Agricultural Land,2,2202,7008966,3183,Semi-Furnished,19,Yes,Sold,Synthetic Demo Data
+239,Kishanganj,Kishanganj City,Residential Plot,4,1807,7602049,4207,Furnished,11,Yes,Sold,Synthetic Demo Data
+240,Kishanganj,Kishanganj City,Residential,3,1490,4633900,3110,Semi-Furnished,7,Yes,Available,Synthetic Demo Data
+241,Kishanganj,Kishanganj City,Agricultural Land,4,707,1688316,2388,Furnished,5,No,Sold,Synthetic Demo Data
+242,Kishanganj,Kishanganj City,Commercial,4,1277,5523025,4325,Unfurnished,14,No,Sold,Synthetic Demo Data
+243,Kishanganj,Kishanganj City,Residential,4,2537,3282878,1294,Unfurnished,14,Yes,Available,Synthetic Demo Data
+244,Lakhisarai,Lakhisarai City,Residential,1,2889,7641405,2645,Semi-Furnished,15,No,Sold,Synthetic Demo Data
+245,Lakhisarai,Lakhisarai City,Residential,4,2698,3326634,1233,Furnished,8,No,Sold,Synthetic Demo Data
+246,Lakhisarai,Lakhisarai City,Agricultural Land,1,1998,2767230,1385,Unfurnished,17,Yes,Sold,Synthetic Demo Data
+247,Lakhisarai,Lakhisarai City,Residential,4,2766,6588612,2382,Unfurnished,14,No,Available,Synthetic Demo Data
+248,Lakhisarai,Lakhisarai City,Agricultural Land,3,1027,1639092,1596,Semi-Furnished,17,No,Available,Synthetic Demo Data
+249,Lakhisarai,Lakhisarai City,Industrial,4,1315,4822105,3667,Unfurnished,1,Yes,Available,Synthetic Demo Data
+250,Lakhisarai,Lakhisarai City,Residential Plot,4,1061,4373442,4122,Unfurnished,14,Yes,Available,Synthetic Demo Data
+251,Madhepura,Madhepura City,Residential Plot,2,1843,6839373,3711,Semi-Furnished,19,No,Sold,Synthetic Demo Data
+252,Madhepura,Madhepura City,Industrial,4,2577,11833584,4592,Unfurnished,18,No,Sold,Synthetic Demo Data
+253,Madhepura,Madhepura City,Residential Plot,1,568,1538144,2708,Semi-Furnished,18,No,Available,Synthetic Demo Data
+254,Madhepura,Madhepura City,Residential Plot,2,2944,9252992,3143,Unfurnished,1,No,Available,Synthetic Demo Data
+255,Madhepura,Madhepura City,Industrial,4,2647,9995072,3776,Furnished,7,Yes,Available,Synthetic Demo Data
+256,Madhepura,Madhepura City,Agricultural Land,3,1281,1635837,1277,Semi-Furnished,4,No,Available,Synthetic Demo Data
+257,Madhepura,Madhepura City,Industrial,4,2180,7095900,3255,Unfurnished,1,Yes,Available,Synthetic Demo Data
+258,Madhubani,Madhubani City,Agricultural Land,4,2797,7079207,2531,Semi-Furnished,5,No,Sold,Synthetic Demo Data
+259,Madhubani,Madhubani City,Residential Plot,4,2737,7255787,2651,Furnished,7,No,Sold,Synthetic Demo Data
+260,Madhubani,Madhubani City,Residential Plot,2,1421,3437399,2419,Unfurnished,15,No,Sold,Synthetic Demo Data
+261,Madhubani,Madhubani City,Residential Plot,3,1928,6738360,3495,Furnished,18,No,Sold,Synthetic Demo Data
+262,Madhubani,Madhubani City,Commercial,3,1913,8352158,4366,Furnished,9,Yes,Sold,Synthetic Demo Data
+263,Madhubani,Madhubani City,Residential Plot,4,2311,8980546,3886,Furnished,6,No,Sold,Synthetic Demo Data
+264,Madhubani,Madhubani City,Industrial,2,1062,1749114,1647,Furnished,1,Yes,Available,Synthetic Demo Data
+265,Madhubani,Madhubani City,Agricultural Land,3,715,1151150,1610,Unfurnished,15,Yes,Available,Synthetic Demo Data
+266,Madhubani,Madhubani City,Commercial,4,521,1799534,3454,Unfurnished,15,No,Available,Synthetic Demo Data
+267,Madhubani,Madhubani City,Residential Plot,1,1676,4215140,2515,Furnished,20,Yes,Available,Synthetic Demo Data
+268,Munger,Munger City,Commercial,1,1217,3542687,2911,Semi-Furnished,15,Yes,Sold,Synthetic Demo Data
+269,Munger,Munger City,Residential Plot,1,653,807761,1237,Semi-Furnished,9,No,Sold,Synthetic Demo Data
+270,Munger,Munger City,Industrial,4,1049,4914565,4685,Semi-Furnished,6,Yes,Sold,Synthetic Demo Data
+271,Munger,Munger City,Agricultural Land,3,1165,4886010,4194,Unfurnished,5,Yes,Sold,Synthetic Demo Data
+272,Munger,Munger City,Commercial,2,1708,6020700,3525,Unfurnished,20,No,Sold,Synthetic Demo Data
+273,Munger,Munger City,Residential,4,2610,6637230,2543,Unfurnished,3,Yes,Available,Synthetic Demo Data
+274,Munger,Munger City,Commercial,1,2455,6198875,2525,Semi-Furnished,12,Yes,Sold,Synthetic Demo Data
+275,Munger,Munger City,Residential Plot,1,1593,4062150,2550,Semi-Furnished,20,No,Available,Synthetic Demo Data
+276,Munger,Munger City,Residential,4,754,2966990,3935,Semi-Furnished,5,No,Sold,Synthetic Demo Data
+277,Nawada,Nawada City,Residential Plot,3,980,3739680,3816,Unfurnished,7,Yes,Available,Synthetic Demo Data
+278,Nawada,Nawada City,Agricultural Land,3,2458,4490766,1827,Semi-Furnished,17,No,Available,Synthetic Demo Data
+279,Nawada,Nawada City,Industrial,1,1513,6030818,3986,Unfurnished,14,No,Available,Synthetic Demo Data
+280,Nawada,Nawada City,Residential,2,2810,4661790,1659,Unfurnished,17,Yes,Available,Synthetic Demo Data
+281,Nawada,Nawada City,Industrial,4,1843,8660257,4699,Furnished,6,No,Available,Synthetic Demo Data
+282,Nawada,Nawada City,Residential,4,2590,7832160,3024,Furnished,16,No,Sold,Synthetic Demo Data
+283,Nawada,Nawada City,Industrial,4,2809,4033724,1436,Unfurnished,9,Yes,Sold,Synthetic Demo Data
+284,Nawada,Nawada City,Residential,2,1542,7006848,4544,Unfurnished,2,Yes,Sold,Synthetic Demo Data
+285,Nawada,Nawada City,Residential,1,1911,7773948,4068,Furnished,15,Yes,Sold,Synthetic Demo Data
+286,Nawada,Nawada City,Commercial,4,2174,4211038,1937,Semi-Furnished,12,No,Sold,Synthetic Demo Data
+287,Nawada,Nawada City,Industrial,2,2038,3114064,1528,Unfurnished,11,Yes,Available,Synthetic Demo Data
+288,Nawada,Nawada City,Industrial,2,2700,7584300,2809,Unfurnished,7,Yes,Available,Synthetic Demo Data
+289,Purnia,Purnia City,Industrial,4,1722,5331312,3096,Unfurnished,12,Yes,Available,Synthetic Demo Data
+290,Purnia,Purnia City,Commercial,3,2386,6244162,2617,Furnished,3,Yes,Sold,Synthetic Demo Data
+291,Purnia,Purnia City,Commercial,1,564,1232340,2185,Furnished,19,Yes,Sold,Synthetic Demo Data
+292,Purnia,Purnia City,Residential,2,2948,11650496,3952,Unfurnished,1,No,Sold,Synthetic Demo Data
+293,Purnia,Purnia City,Commercial,1,1459,4975190,3410,Furnished,16,No,Available,Synthetic Demo Data
+294,Purnia,Purnia City,Industrial,3,2859,7164654,2506,Furnished,9,Yes,Available,Synthetic Demo Data
+295,Purnia,Purnia City,Residential Plot,1,2193,5328990,2430,Unfurnished,18,Yes,Sold,Synthetic Demo Data
+296,Rohtas,Rohtas City,Residential,3,2776,8966480,3230,Unfurnished,12,No,Sold,Synthetic Demo Data
+297,Rohtas,Rohtas City,Residential Plot,4,2172,3933492,1811,Furnished,17,No,Available,Synthetic Demo Data
+298,Rohtas,Rohtas City,Commercial,4,1423,3459313,2431,Furnished,17,No,Sold,Synthetic Demo Data
+299,Rohtas,Rohtas City,Commercial,4,2782,9375340,3370,Furnished,8,Yes,Sold,Synthetic Demo Data
+300,Saharsa,Saharsa City,Agricultural Land,3,823,4096071,4977,Furnished,17,Yes,Available,Synthetic Demo Data
+301,Saharsa,Saharsa City,Industrial,1,1599,4387656,2744,Furnished,6,Yes,Sold,Synthetic Demo Data
+302,Saharsa,Saharsa City,Residential Plot,3,1355,6451155,4761,Furnished,6,Yes,Available,Synthetic Demo Data
+303,Saharsa,Saharsa City,Commercial,2,2461,12169645,4945,Semi-Furnished,7,No,Sold,Synthetic Demo Data
+304,Saharsa,Saharsa City,Industrial,3,2059,6401431,3109,Semi-Furnished,8,No,Sold,Synthetic Demo Data
+305,Samastipur,Samastipur City,Agricultural Land,3,2408,3860024,1603,Furnished,11,No,Sold,Synthetic Demo Data
+306,Samastipur,Samastipur City,Commercial,2,687,2407248,3504,Furnished,8,No,Sold,Synthetic Demo Data
+307,Samastipur,Samastipur City,Residential Plot,2,1124,2251372,2003,Semi-Furnished,18,Yes,Sold,Synthetic Demo Data
+308,Samastipur,Samastipur City,Residential Plot,3,2755,10692155,3881,Semi-Furnished,20,No,Sold,Synthetic Demo Data
+309,Samastipur,Samastipur City,Residential Plot,2,1189,4994989,4201,Furnished,17,No,Available,Synthetic Demo Data
+310,Samastipur,Samastipur City,Residential,1,2720,10412160,3828,Furnished,1,Yes,Sold,Synthetic Demo Data
+311,Samastipur,Samastipur City,Commercial,1,1063,4944013,4651,Unfurnished,4,Yes,Available,Synthetic Demo Data
+312,Samastipur,Samastipur City,Residential Plot,1,2571,7885257,3067,Unfurnished,20,No,Sold,Synthetic Demo Data
+313,Samastipur,Samastipur City,Industrial,4,564,692028,1227,Furnished,0,No,Sold,Synthetic Demo Data
+314,Samastipur,Samastipur City,Agricultural Land,2,570,1856490,3257,Furnished,3,Yes,Available,Synthetic Demo Data
+315,Samastipur,Samastipur City,Industrial,3,1286,4807068,3738,Semi-Furnished,8,No,Available,Synthetic Demo Data
+316,Samastipur,Samastipur City,Agricultural Land,2,2028,5806164,2863,Unfurnished,7,No,Available,Synthetic Demo Data
+317,Saran,Saran City,Agricultural Land,4,629,995078,1582,Semi-Furnished,17,No,Available,Synthetic Demo Data
+318,Saran,Saran City,Commercial,1,538,2193964,4078,Semi-Furnished,13,No,Available,Synthetic Demo Data
+319,Saran,Saran City,Residential,2,2663,13219132,4964,Furnished,18,No,Sold,Synthetic Demo Data
+320,Saran,Saran City,Residential,3,690,3439650,4985,Unfurnished,18,Yes,Available,Synthetic Demo Data
+321,Saran,Saran City,Commercial,2,1788,2260032,1264,Unfurnished,12,Yes,Sold,Synthetic Demo Data
+322,Saran,Saran City,Commercial,4,1165,4087985,3509,Unfurnished,17,No,Sold,Synthetic Demo Data
+323,Saran,Saran City,Residential,3,1073,4760901,4437,Furnished,3,No,Available,Synthetic Demo Data
+324,Saran,Saran City,Industrial,4,811,2104545,2595,Semi-Furnished,0,No,Sold,Synthetic Demo Data
+325,Saran,Saran City,Residential Plot,4,2509,5354206,2134,Semi-Furnished,5,No,Available,Synthetic Demo Data
+326,Saran,Saran City,Commercial,1,1709,7635812,4468,Furnished,8,Yes,Sold,Synthetic Demo Data
+327,Saran,Saran City,Agricultural Land,3,1131,4782999,4229,Semi-Furnished,3,Yes,Available,Synthetic Demo Data
+328,Sheikhpura,Sheikhpura City,Residential Plot,3,1762,5323002,3021,Furnished,4,Yes,Available,Synthetic Demo Data
+329,Sheikhpura,Sheikhpura City,Industrial,4,2265,6881070,3038,Furnished,0,Yes,Sold,Synthetic Demo Data
+330,Sheikhpura,Sheikhpura City,Industrial,3,2770,4379370,1581,Semi-Furnished,0,No,Sold,Synthetic Demo Data
+331,Sheikhpura,Sheikhpura City,Residential,2,2088,9168408,4391,Unfurnished,16,Yes,Sold,Synthetic Demo Data
+332,Sheikhpura,Sheikhpura City,Residential Plot,3,1194,2110992,1768,Semi-Furnished,15,Yes,Available,Synthetic Demo Data
+333,Sheikhpura,Sheikhpura City,Residential Plot,4,1184,3528320,2980,Semi-Furnished,15,Yes,Sold,Synthetic Demo Data
+334,Sheikhpura,Sheikhpura City,Agricultural Land,2,1530,3381300,2210,Semi-Furnished,3,Yes,Sold,Synthetic Demo Data
+335,Sheikhpura,Sheikhpura City,Residential Plot,4,527,1486140,2820,Semi-Furnished,14,No,Sold,Synthetic Demo Data
+336,Sheikhpura,Sheikhpura City,Residential Plot,3,2934,5155038,1757,Unfurnished,6,No,Sold,Synthetic Demo Data
+337,Sheikhpura,Sheikhpura City,Residential Plot,3,1227,3473637,2831,Unfurnished,20,No,Available,Synthetic Demo Data
+338,Sheohar,Sheohar City,Residential Plot,4,1834,5025160,2740,Semi-Furnished,3,Yes,Available,Synthetic Demo Data
+339,Sheohar,Sheohar City,Agricultural Land,2,2753,3606430,1310,Semi-Furnished,9,Yes,Sold,Synthetic Demo Data
+340,Sheohar,Sheohar City,Residential Plot,2,2545,4504650,1770,Semi-Furnished,4,No,Sold,Synthetic Demo Data
+341,Sheohar,Sheohar City,Industrial,4,802,2437278,3039,Unfurnished,12,No,Available,Synthetic Demo Data
+342,Sheohar,Sheohar City,Industrial,1,1972,8031956,4073,Furnished,7,No,Available,Synthetic Demo Data
+343,Sitamarhi,Sitamarhi City,Agricultural Land,3,681,2387586,3506,Semi-Furnished,3,Yes,Available,Synthetic Demo Data
+344,Sitamarhi,Sitamarhi City,Industrial,2,1559,3287931,2109,Semi-Furnished,11,No,Sold,Synthetic Demo Data
+345,Sitamarhi,Sitamarhi City,Industrial,2,2910,11721480,4028,Semi-Furnished,0,No,Available,Synthetic Demo Data
+346,Sitamarhi,Sitamarhi City,Residential,1,1710,4964130,2903,Unfurnished,4,No,Sold,Synthetic Demo Data
+347,Sitamarhi,Sitamarhi City,Commercial,4,1905,5838825,3065,Semi-Furnished,15,Yes,Sold,Synthetic Demo Data
+348,Sitamarhi,Sitamarhi City,Residential,3,2353,5896618,2506,Furnished,3,Yes,Sold,Synthetic Demo Data
+349,Siwan,Siwan City,Commercial,2,947,3762431,3973,Unfurnished,5,Yes,Sold,Synthetic Demo Data
+350,Siwan,Siwan City,Agricultural Land,2,2793,8228178,2946,Semi-Furnished,20,Yes,Available,Synthetic Demo Data
+351,Siwan,Siwan City,Residential,2,2270,6401400,2820,Semi-Furnished,18,No,Sold,Synthetic Demo Data
+352,Siwan,Siwan City,Commercial,2,518,2116548,4086,Semi-Furnished,2,Yes,Available,Synthetic Demo Data
+353,Siwan,Siwan City,Commercial,4,1998,5064930,2535,Furnished,8,No,Sold,Synthetic Demo Data
+354,Siwan,Siwan City,Industrial,4,2945,8219495,2791,Unfurnished,3,No,Sold,Synthetic Demo Data
+355,Siwan,Siwan City,Commercial,3,2375,8854000,3728,Unfurnished,18,Yes,Available,Synthetic Demo Data
+356,Siwan,Siwan City,Commercial,3,1782,2997324,1682,Furnished,5,No,Available,Synthetic Demo Data
+357,Supaul,Supaul City,Agricultural Land,2,2592,7234272,2791,Unfurnished,12,No,Available,Synthetic Demo Data
+358,Supaul,Supaul City,Industrial,2,2493,9480879,3803,Unfurnished,5,No,Sold,Synthetic Demo Data
+359,Supaul,Supaul City,Residential Plot,4,1074,2111484,1966,Unfurnished,1,No,Available,Synthetic Demo Data
+360,Supaul,Supaul City,Commercial,4,2484,4369356,1759,Unfurnished,16,No,Sold,Synthetic Demo Data
+361,Vaishali,Vaishali City,Agricultural Land,4,2514,7295628,2902,Furnished,2,Yes,Available,Synthetic Demo Data
+362,Vaishali,Vaishali City,Residential Plot,2,1696,2260768,1333,Unfurnished,9,Yes,Sold,Synthetic Demo Data
+363,Vaishali,Vaishali City,Agricultural Land,1,2816,11942656,4241,Unfurnished,3,No,Sold,Synthetic Demo Data
+364,Vaishali,Vaishali City,Residential,4,2720,12427680,4569,Unfurnished,6,No,Available,Synthetic Demo Data
+365,Vaishali,Vaishali City,Residential,4,1513,3659947,2419,Semi-Furnished,11,Yes,Sold,Synthetic Demo Data
+366,Vaishali,Vaishali City,Commercial,2,980,4288480,4376,Unfurnished,18,No,Sold,Synthetic Demo Data
+367,Vaishali,Vaishali City,Commercial,2,1179,4389417,3723,Furnished,1,No,Sold,Synthetic Demo Data
+368,West Champaran,West Champaran City,Commercial,3,2944,10027264,3406,Unfurnished,9,No,Sold,Synthetic Demo Data
+369,West Champaran,West Champaran City,Residential,2,2607,12740409,4887,Semi-Furnished,1,No,Available,Synthetic Demo Data
+370,West Champaran,West Champaran City,Commercial,3,1043,2317546,2222,Furnished,12,No,Available,Synthetic Demo Data
+371,West Champaran,West Champaran City,Residential Plot,4,2865,10858350,3790,Semi-Furnished,14,Yes,Available,Synthetic Demo Data
+372,West Champaran,West Champaran City,Residential Plot,3,2150,7118650,3311,Semi-Furnished,15,No,Available,Synthetic Demo Data
+373,West Champaran,West Champaran City,Agricultural Land,3,881,3694033,4193,Furnished,17,No,Available,Synthetic Demo Data
+374,West Champaran,West Champaran City,Commercial,4,2259,10341702,4578,Semi-Furnished,10,No,Sold,Synthetic Demo Data
+375,West Champaran,West Champaran City,Commercial,4,2741,9777147,3567,Semi-Furnished,1,Yes,Available,Synthetic Demo Data
+376,West Champaran,West Champaran City,Residential,2,2382,3015612,1266,Semi-Furnished,14,Yes,Sold,Synthetic Demo Data
+377,Jamui,Jamui Rural City,Commercial,3,1328,5338560,4020,Furnished,8,Yes,Sold,Synthetic Demo Data
+378,Jamui,Jamui Rural City,Residential Plot,2,1525,2343925,1537,Furnished,12,No,Available,Synthetic Demo Data
+379,Jamui,Jamui Rural City,Residential,1,2258,8770072,3884,Furnished,6,No,Available,Synthetic Demo Data
+380,Jamui,Jamui Rural City,Commercial,4,1043,3787133,3631,Furnished,0,No,Available,Synthetic Demo Data
