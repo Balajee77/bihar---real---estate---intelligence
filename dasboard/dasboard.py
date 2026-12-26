@@ -37,74 +37,27 @@ st.divider()
 
 
 # ---------------------------------
-# LOAD DATA FROM MYSQL DATABASE
+# LOAD DATA FROM CSV FILES
 # ---------------------------------
 
-import sys
+DATA_DIR = os.path.join(BASE_DIR, "data")
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-
-sys.path.insert(0, os.path.join(BASE_DIR, "src"))
-
-from db_connection import get_connection
+DISTRICT_FILE = os.path.join(DATA_DIR, "districts.csv")
+PROPERTY_FILE = os.path.join(DATA_DIR, "properties_cleaned.csv")
 
 
 @st.cache_data
 def load_districts():
-
-    connection = get_connection()
-
-    try:
-        query = """
-        SELECT district_id, district_name, state
-        FROM districts
-        ORDER BY district_name
-        """
-
-        df = pd.read_sql_query(query, connection)
-
-        # Dashboard compatibility
-        df["data_status"] = "Synthetic Demo Data"
-
-        return df
-
-    finally:
-        connection.close()
+    return pd.read_csv(DISTRICT_FILE)
 
 
 @st.cache_data
 def load_properties():
-
-    connection = get_connection()
-
-    try:
-        query = """
-        SELECT
-            p.property_id,
-            d.district_name,
-            p.location,
-            p.property_type,
-            p.area_sqft,
-            p.price,
-            p.bedrooms
-        FROM properties p
-        INNER JOIN districts d
-        ON p.district_id = d.district_id
-        ORDER BY p.property_id
-        """
-
-        df = pd.read_sql_query(query, connection)
-
-        return df
-
-    finally:
-        connection.close()
+    return pd.read_csv(PROPERTY_FILE)
 
 
 districts_df = load_districts()
 properties_df = load_properties()
-
-
 
 # ---------------------------------
 # RENAME PROPERTY COLUMNS
