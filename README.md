@@ -1,5 +1,12 @@
 # 🏠 Bihar Real Estate Intelligence
 
+## 🚀 Live Project
+
+**[Click Here to View Live Dashboard](https://bihar---real---estate---intelligence-br9mizqjtnf7kpvyacs3tv.streamlit.app/)**
+
+**[GitHub Repository](https://github.com/Balajee77/bihar---real---estate---intelligence)**
+---
+
 ### Python Data Analytics Project
 
 Bihar Real Estate Intelligence is a data analytics project designed to analyze property market data across 38 districts of Bihar through an interactive Streamlit dashboard.
